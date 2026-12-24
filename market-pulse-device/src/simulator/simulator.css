@@ -1,0 +1,252 @@
+.simulator {
+  background: radial-gradient(ellipse at 45% 30%, #343638, #18191b 62%, #0d0e10);
+}
+
+.stage {
+  flex: 1;
+  min-width: 0;
+  margin: 5vh 5vw;
+  grid-template: 100% / 100%;
+}
+
+.device {
+  aspect-ratio: 2040 / 910;
+  container-type: inline-size;
+  position: relative;
+  flex-shrink: 0;
+  transform: scale(0);
+}
+
+.device::before {
+  content: "";
+  position: absolute;
+  inset: 94% 4% 0;
+  border-radius: 2cqw;
+  background: linear-gradient(90deg, #171514, #463f39 5%, #0c0c0d 12%, #09090a 83%, #3a3533, #0c0c0c);
+  box-shadow: 0 1cqw 2.5cqw #000, 0 .3cqw .6cqw #000;
+}
+
+.chassis, .bezel, .top-plate, .glass, .hardware {
+  position: absolute;
+}
+
+.chassis {
+  inset: 4.4% 0 2%;
+  border-radius: 11cqw 11cqw 8cqw 8cqw;
+  background: linear-gradient(90deg, #2c2b2b, #757678 6%, #443f3e 82%, #8f8881 96%, #302b29);
+  box-shadow: inset 0 .1cqw .2cqw #ffffff44, 0 1.3cqw 2.6cqw #0008;
+}
+
+.top-plate {
+  inset: 4.4% 3.6% 78%;
+  border-radius: 7cqw 7cqw 0 0 / 4cqw 4cqw 0 0;
+  background:
+    linear-gradient(#ffffff0d, #00000012) 0 0 / 100% 3px,
+    linear-gradient(105deg, #646668, #9a9da1 9%, #5b5c5e 27%, #373636 69%, #766e69 91%, #a09990);
+  box-shadow: inset 0 .1cqw .1cqw #fff3;
+}
+
+.hardware {
+  right: 8%;
+  top: 0;
+  display: flex;
+  align-items: end;
+  gap: 1.4cqw;
+}
+
+.hardware i, .knob {
+  width: 4.2cqw;
+  height: 1.2cqw;
+  margin-bottom: .75cqw;
+  border-radius: 50%;
+  background: linear-gradient(165deg, #aaa9a7, #333, #87817d);
+  box-shadow: inset 0 0 0 .08cqw #c4bbb5, 0 .26cqw #151414, 0 .45cqw .3cqw #000b;
+}
+
+.knob {
+  position: relative;
+  width: 10.2cqw;
+  height: 4cqw;
+  margin: 0 0 0 2.4cqw;
+  border-radius: 50% / 19%;
+  background:
+    repeating-linear-gradient(55deg, #0009 0, #fff5 .08cqw, transparent .18cqw, #0005 .31cqw),
+    repeating-linear-gradient(-55deg, #0009 0, #fff5 .08cqw, transparent .18cqw, #0005 .31cqw),
+    linear-gradient(90deg, #333, #cec4b6 13%, #4c4742 40%, #171616 78%, #a69a8b 96%, #333);
+}
+
+.knob::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 55%;
+  border-radius: 50%;
+  background: linear-gradient(105deg, #706d6a, #393431 25%, #211f1d 86%, #65615d);
+  border: .08cqw solid #b1a499;
+}
+
+.knob::after {
+  content: "";
+  position: absolute;
+  top: 12%;
+  left: 49%;
+  width: .28cqw;
+  height: 1.1cqw;
+  transform: skew(-6deg);
+  background: #ffb345;
+  box-shadow: 0 0 .65cqw #ff7400;
+}
+
+.bezel {
+  inset: 9% 1.15% 2.3% .9%;
+  border-radius: 7.9cqw;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  padding-bottom: .56cqw;
+  font-size: 1.1cqw;
+  line-height: 1.45;
+  font-weight: 620;
+  letter-spacing: .48em;
+  color: #171616;
+  text-shadow: 0 .065cqw #fff7;
+  background:
+    linear-gradient(#ffffff0f, #00000010) 0 0 / 100% 3px,
+    linear-gradient(107deg, #443f3e, #b8b3ab 5%, #6b6764 19%, #9a9590 36%, #bab4ab 52%, #736d68 70%, #575350 90%, #aea499);
+  box-shadow: inset 0 .12cqw .16cqw #fff, inset 0 -.17cqw .18cqw #181512,
+    -.08cqw .12cqw .2cqw #211f1d;
+}
+
+.glass {
+  inset: 12.09% auto auto 2.941176%;
+  width: 94.117647%;
+  border-radius: 6.1cqw;
+  background: #000;
+  overflow: hidden;
+  box-shadow: 0 0 0 .18cqw #111, 0 0 0 .24cqw #cbc3b8, 0 0 0 .36cqw #393634;
+}
+
+.glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 .12cqw .2cqw #ffffff45;
+  background: linear-gradient(122deg, #ffffff08, transparent 29%, transparent 73%, #fff1 155%);
+  pointer-events: none;
+}
+
+.glass .display { width: 100%; }
+
+.controls-toggle, .controls button, .controls select {
+  background: #292b2e;
+  border: 1px solid #ffffff1a;
+  border-radius: 8px;
+  padding: .5em .8em;
+  cursor: pointer;
+}
+
+.controls-toggle:hover, .controls button:hover, .controls select:hover { background: #36383b; }
+
+.controls-toggle {
+  position: fixed;
+  top: 18px;
+  right: 22px;
+  z-index: 1;
+  font-size: 14px;
+}
+
+.controls {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  width: 340px;
+  padding: 20px 22px;
+  font-size: 14px;
+  background: #161719;
+  border-left: 1px solid #ffffff18;
+  z-index: 0;
+}
+
+.controls h1 { font-size: 20px; font-weight: 610; }
+.controls fieldset { margin-top: clamp(12px, 3vh, 36px); }
+.controls fieldset:disabled { opacity: .45; }
+.controls legend {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #aaaeb5;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: clamp(32px, 4.6vh, 50px);
+}
+
+.controls button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.controls button svg { width: 16px; height: 16px; }
+.controls input[type="range"] { width: 80px; accent-color: #ff952e; }
+.controls input[role="switch"] {
+  appearance: none;
+  cursor: pointer;
+  background: #44474a;
+  border-radius: 24px;
+  padding: 3px;
+  width: 36px;
+}
+
+.controls input[role="switch"]::before {
+  content: "";
+  display: block;
+  border-radius: 50%;
+  background: white;
+  width: 14px;
+  height: 14px;
+}
+
+.controls input:checked { background: #cc6608; }
+.controls input:checked::before { transform: translateX(16px); }
+
+.diagnostics { font-size: 12px; color: #b9bcc2; line-height: 1.5; }
+.diagnostics dl { display: grid; grid-template-columns: 1fr auto; margin-top: 8px; }
+.diagnostics dd { text-align: right; color: var(--text-primary); }
+.diagnostics h2 { color: var(--clock-accent); margin-top: 12px; }
+.diagnostics > div { margin-top: 8px; }
+.diagnostics strong { color: var(--text-primary); }
+.diagnostics button:disabled { opacity: .5; cursor: default; }
+.controls:has(.diagnostics) { padding-top: 0; }
+.controls:has(.diagnostics) h1 { position: sticky; top: 0; padding: 18px 0; background: #161719; }
+.controls:has(.diagnostics) fieldset { margin-top: 10px; }
+.controls:has(.diagnostics) label { min-height: 32px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .controls input::before { transition: transform 150ms ease; }
+  .controls { animation: reveal 160ms ease-out; }
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateX(12px); }
+}
+
+@media (height < 755px) {
+  .controls { font-size: 13px; padding-top: 9px; }
+  .controls-toggle { top: 8px; }
+  .controls label { min-height: 28px; }
+  .controls fieldset { margin-top: 10px; }
+  .controls button, .controls select { padding-block: 4px; }
+}
+
+@media (height < 575px) {
+  .controls { zoom: .8; }
+  .controls-toggle { zoom: .8; }
+}

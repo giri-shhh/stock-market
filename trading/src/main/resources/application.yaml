@@ -1,0 +1,547 @@
+youtube:
+  enabled: ${YOUTUBE_ENABLED:true}
+  admin-owners: ${YOUTUBE_ADMIN_OWNERS:}
+  # Canonical handles checked against channels.list. Reject reassignment to another channel.
+  channels:
+    cnbc-tv18: { id: UCmRbHAgG2k2vDUvb3xsEunQ, category: INDIA, language: en, priority: 1, enabled: true }
+    etnow: { id: UCI_mwTKUhicNzFrhm33MzBQ, category: INDIA, language: en, priority: 2, enabled: true }
+    ndtvprofitindia: { id: UC3uJIdRFTGgLWrUziaHbzrg, category: INDIA, language: en, priority: 3, enabled: true }
+    zeebusiness: { id: UCkXopQ3ubd-rnXnStZqCl2w, category: INDIA, language: hi, priority: 4, enabled: true }
+    cnbcawaaz: { id: UCQIycDaLsBpMKjOCeaKUYVg, category: INDIA, language: hi, priority: 5, enabled: true }
+    moneycontrol: { id: UChftTVI0QJmyXkajQYt2tiQ, category: INDIA, language: en, priority: 6, enabled: true }
+    businesstoday: { id: UCaPHWiExfUWaKsUtENLCv5w, category: INDIA, language: en, priority: 7, enabled: true }
+    livemint: { id: UCUI9vm69ZbAqRK3q3vKLWCQ, category: INDIA, language: en, priority: 8, enabled: true }
+    theeconomictimes: { id: UCJFOER35ggIWwsXh2ZDnqyg, category: INDIA, language: en, priority: 9, enabled: true }
+    markets: { id: UCIALMKvObZNtJ6AmdCLP7Lg, category: GLOBAL, language: en, priority: 10, enabled: true }
+    cnbc: { id: UCvJJ_dzjViJCoLf5uKUTwoA, category: GLOBAL, language: en, priority: 11, enabled: true }
+    yahoofinance: { id: UCEAZeUIeJs0IjQiqTCdVSIg, category: GLOBAL, language: en, priority: 12, enabled: true }
+    reuters: { id: UChqUTb7kYRX8-EiaN3XFrSQ, category: GLOBAL, language: en, priority: 13, enabled: true }
+    financialtimes: { id: UCoUxsWakJucWg46KW5RsvPw, category: GLOBAL, language: en, priority: 14, enabled: true }
+    wsj: { id: UCK7tptUDHh-RYDsdxO1-5QQ, category: GLOBAL, language: en, priority: 15, enabled: true }
+    varsitybyzerodha: { id: UCQXwgooTlP6tk2a-u6vgyUA, category: LEARNING, language: en, priority: 16, enabled: true }
+    tradingview: { id: UCfOflihrkOKDQZ_ZKtF2VfQ, category: LEARNING, language: en, priority: 17, enabled: true }
+    carachanaranade: { id: UCe3qdG0A_gr-sEdat5y2twQ, category: LEARNING, language: en, priority: 18, enabled: true }
+    pranjalkamra: { id: UCwAdQUuPT6laN-AQR17fe1g, category: LEARNING, language: hi, priority: 19, enabled: true }
+    coindesk: { id: UC7TghOL755nBk7HelHoi9LQ, category: CRYPTO, language: en, priority: 20, enabled: true }
+    cointelegraph: { id: UCRqBu-grVX1p97WaX4d-OuQ, category: CRYPTO, language: en, priority: 21, enabled: true }
+  financial-terms: [market, markets, stocks, stock, equities, shares, earnings, trading, funds, investing, investors,
+    investor, investment, investments, portfolio, mutual fund, ETF, derivatives, options, futures,
+    business live, finance, financial, economy, economic, inflation, jobs report, rate decision, currencies,
+    forex, fintech, banking, bonds, treasury, tariffs, crude, oil, gas prices, commodities, crypto,
+    शेयर, बाजार, बाज़ार, सेंसेक्स, निफ्टी, सोना, चांदी, निवेश, बैंक, स्टॉक]
+  keywords:
+    INDIA: [India, NSE, BSE, Nifty, Sensex, RBI]
+    GLOBAL: [Wall Street, Nasdaq, NYSE, S&P 500, Dow Jones, Fed]
+    STOCKS: [stocks, stock, shares, equity, equities]
+    INDICES: [index, indices, nifty, nifty50, sensex, Nasdaq, S&P 500]
+    OPTIONS: [options, option chain, puts, calls, straddle]
+    COMMODITIES: [gold, silver, brent, oil, copper, commodities, MCX]
+    CRYPTO: [BTC, ETH, bitcoin, ethereum, crypto, blockchain]
+    FOREX: [forex, currency, rupee, USDINR, EURUSD, dollar]
+    IPO: [IPO, initial public offering]
+    EARNINGS: [earnings, results, quarterly profit]
+    ECONOMY: [GDP, inflation, economy, policy rates, recession]
+    LEARNING: [tutorial, explained, how to, beginners, learn]
+  aliases:
+    NIFTY50: [Nifty 50, NIFTY50]
+    BANKNIFTY: [Bank Nifty, Nifty Bank, BankNifty]
+    SENSEX: [Sensex]
+    RELIANCE: [Reliance Industries]
+    HDFCBANK: [HDFC Bank, HDFCBANK]
+    BTC: [Bitcoin, BTC]
+    ETH: [Ethereum, ETH]
+    GOLD: [Gold]
+    SILVER: [Silver]
+    BRENT: [Brent Crude, Brent oil]
+
+spring:
+  application:
+    name: data-ingestion
+  threads:
+    virtual:
+      enabled: true
+  main:
+    keep-alive: true
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/cryptomarket}
+  data:
+    mongodb:
+      auto-index-creation: false
+  devtools:
+    restart:
+      enabled: false
+
+server:
+  port: ${SERVER_PORT:8080}
+  http2:
+    enabled: true
+
+springdoc:
+  default-produces-media-type: application/json
+  override-with-generic-response: false
+
+twelve-data:
+  api-key: "${TWELVE_DATA_API_KEY:}"
+  index-mappings: "${TWELVE_DATA_INDEX_MAPPINGS:}"
+  forex-pairs: "${TWELVE_DATA_FOREX_PAIRS:USD/INR,EUR/USD,GBP/USD,USD/JPY,GBP/INR,EUR/INR,USD/CHF,AUD/USD}"
+  refresh-ms: ${TWELVE_DATA_REFRESH_MS:60000}
+  quote-refresh-seconds: ${TWELVE_DATA_QUOTE_REFRESH_SECONDS:900}
+  minute-budget: ${TWELVE_DATA_MINUTE_BUDGET:8}
+  daily-budget: ${TWELVE_DATA_DAILY_BUDGET:800}
+
+market-events:
+  upstox-futures-cron: "${MARKET_EVENTS_UPSTOX_FUTURES_CRON:0 15 7 * * *}"
+  bls:
+    cron: "${MARKET_EVENTS_BLS_CRON:0 0 6 * * *}"
+    zone: ${MARKET_EVENTS_BLS_ZONE:Asia/Kolkata}
+
+coindcx:
+  rest-url: https://api.coindcx.com
+  socket-url: https://stream-spot.coindcx.com
+  symbol: BTCINR
+  spot:
+    additional-markets: ${COINDCX_SPOT_ADDITIONAL_MARKETS:USDTINR,BNBINR,USDCINR,XRPINR,SOLINR,TRXINR,HYPEINR,ZECINR,DOGEINR,LINKINR}
+    full-history-markets: ${COINDCX_SPOT_FULL_HISTORY_MARKETS:ETHINR}
+    # Fall back to the legacy ETH settings for existing installations.
+    freshness-ms: ${COINDCX_SPOT_FRESHNESS_MS:${coindcx.ethereum.freshness-ms}}
+    refresh-ms: ${COINDCX_SPOT_REFRESH_MS:${coindcx.ethereum.refresh-ms}}
+  ethereum:
+    symbol: ${COINDCX_ETH_SYMBOL:}
+    freshness-ms: ${COINDCX_ETH_FRESHNESS_MS:90000}
+    refresh-ms: ${COINDCX_ETH_REFRESH_MS:30000}
+  candle-interval: 1m
+  historical-intervals: [1m, 15m, 1h, 1d]
+  history-limit: 500
+  trade-limit: 50
+  socket:
+    reconnect-delay-ms: 1000
+    reconnect-max-delay-ms: 30000
+    reconnect-multiplier: 2.0
+  http:
+    connect-timeout-ms: 5000
+    read-timeout-ms: 10000
+  cache:
+    trades: 100
+    candles: 500
+    sse-timeout-ms: 0
+    sse-queue-capacity: 2000
+  history:
+    enabled: ${MARKET_HISTORY_ENABLED:true}
+    persistence-enabled: ${MARKET_PERSISTENCE_ENABLED:true}
+    intervals: [1m, 15m, 1h, 1d]
+    initial-limit: 500
+    request-limit: 1000
+    lookback-1m-days: 7
+    lookback-15m-days: 60
+    lookback-1h-days: 180
+    lookback-1d-days: 730
+    overlap-candles: 2
+    reconcile-delay-ms: 300000
+    quote-write-interval-ms: 1000
+    async-queue-capacity: 10000
+    trade-retention-days: 30
+    max-retries: 3
+    retry-base-delay-ms: 250
+    request-delay-ms: 120
+
+marketaux:
+  enabled: ${MARKETAUX_ENABLED:true}
+  base-url: https://api.marketaux.com
+  api-token: "${MARKETAUX_API_TOKEN:}"
+  polling:
+    enabled: true
+    interval-ms: 300000
+    initial-delay-ms: 10000
+  news:
+    default-limit: 10
+    max-limit: 50
+    language: en
+    lookback-hours: 24
+  http:
+    connect-timeout-ms: 5000
+    read-timeout-ms: 15000
+  retry:
+    max-attempts: 3
+    base-delay-ms: 1000
+  sentiment:
+    bullish-threshold: 0.1
+    bearish-threshold: -0.1
+
+newsdata:
+  enabled: ${NEWSDATA_ENABLED:true}
+  base-url: https://newsdata.io/api/1
+  api-key: "${NEWSDATA_API_KEY:}"
+  polling:
+    enabled: true
+    interval-ms: 600000
+    initial-delay-ms: 20000
+  news:
+    language: en
+    country: in
+    size: 10
+    lookback-hours: 24
+  quota:
+    daily-credit-budget: 20
+  queries:
+    - Indian stock market
+    - NSE
+    - BSE
+    - NIFTY
+    - BANK NIFTY
+    - Indian equities
+    - RBI
+    - Indian banking
+    - HDFC Bank
+    - ICICI Bank
+    - SBI
+    - India inflation
+    - India GDP
+    - RBI monetary policy
+    - Indian interest rates
+    - Indian economy
+    - Indian corporate earnings
+    - Indian companies results
+    - Indian IPO
+    - FII and DII
+    - SEBI regulations
+    - government economic policy India
+    - Federal Reserve
+    - US inflation
+    - NASDAQ
+    - S&P 500
+    - global markets
+    - Brent crude
+    - WTI crude
+    - gold prices
+    - oil market
+    - commodity markets
+    - Bitcoin
+    - Ethereum
+    - cryptocurrency market
+    - cryptocurrency regulations
+    - crypto market movements
+    - cryptocurrency exchanges
+  max-queries-per-cycle: 1
+  cache-ttl-ms: 120000
+
+whatsapp:
+  api:
+    base-url: https://graph.facebook.com
+    version: ${WHATSAPP_API_VERSION:v26.0}
+    phone-number-id: "${WHATSAPP_PHONE_NUMBER_ID:}"
+    business-account-id: "${WHATSAPP_BUSINESS_ACCOUNT_ID:}"
+    access-token: "${WHATSAPP_ACCESS_TOKEN:}"
+    app-secret: "${WHATSAPP_APP_SECRET:}"
+    webhook-verify-token: ${WHATSAPP_WEBHOOK_VERIFY_TOKEN:}
+    connect-timeout: ${WHATSAPP_CONNECT_TIMEOUT:5s}
+    read-timeout: ${WHATSAPP_READ_TIMEOUT:15s}
+  bulk:
+    max-concurrency: ${WHATSAPP_BULK_MAX_CONCURRENCY:2}
+    min-interval: ${WHATSAPP_BULK_MIN_INTERVAL:250ms}
+  internal-api-key: ${WHATSAPP_INTERNAL_API_KEY:}
+
+eia:
+  brent:
+    sync-enabled: ${EIA_BRENT_SYNC_ENABLED:false}
+    api-key: ${EIA_API_KEY:}
+    refresh-ms: ${EIA_BRENT_REFRESH_MS:21600000}
+
+fred:
+  enabled: ${FRED_ENABLED:false}
+  api-key: "${FRED_API_KEY:}"
+  cron: "${FRED_CRON:0 0 19 * * *}"
+  backfill-months: ${FRED_BACKFILL_MONTHS:12}
+  overlap-days: ${FRED_OVERLAP_DAYS:7}
+
+upstox:
+  depth:
+    bucket-seconds: ${UPSTOX_DEPTH_BUCKET_SECONDS:5}
+    retention-days: ${UPSTOX_DEPTH_RETENTION_DAYS:14}
+  analytics-token: "${UPSTOX_ANALYTICS_TOKEN:}"
+  access-token: "${UPSTOX_ACCESS_TOKEN:}"
+  global-refresh-interval: ${UPSTOX_GLOBAL_REFRESH_INTERVAL:60s}
+  option-stream-keys: ${UPSTOX_OPTION_STREAM_KEYS:500}
+  mcx:
+    roll-trading-days: ${UPSTOX_MCX_ROLL_TRADING_DAYS:0}
+  commodities:
+    brent:
+      enabled: ${UPSTOX_BRENT_ENABLED:true}
+      instrument-key: 'GLOBAL_INDICATOR|BZUSD'
+      symbol: BRENT
+      display-name: Brent Crude Oil
+      currency: USD
+      unit: BARREL
+      provider-refresh-interval: 20s
+      refresh-interval: ${UPSTOX_BRENT_REFRESH_INTERVAL:20s}
+      preferred-transport: ${UPSTOX_BRENT_TRANSPORT:WEBSOCKET}
+      rest-fallback-enabled: ${UPSTOX_BRENT_REST_FALLBACK_ENABLED:true}
+      stale-threshold: ${UPSTOX_BRENT_STALE_THRESHOLD:90s}
+      historical-backfill-days: ${UPSTOX_BRENT_BACKFILL_DAYS:90}
+      retention-days: ${UPSTOX_BRENT_RETENTION_DAYS:400}
+  watchlist:
+    - id: nifty-50
+      instrument-key: 'NSE_INDEX|Nifty 50'
+      unit: points
+      minute-candles: true
+    - id: bank-nifty
+      instrument-key: 'NSE_INDEX|Nifty Bank'
+      unit: points
+    - id: sensex
+      instrument-key: 'BSE_INDEX|SENSEX'
+      unit: points
+    - id: india-vix
+      instrument-key: 'NSE_INDEX|India VIX'
+      unit: points
+    - id: nifty-midcap-100
+      instrument-key: 'NSE_INDEX|NIFTY MIDCAP 100'
+      unit: points
+    - id: nifty-smallcap-100
+      instrument-key: 'NSE_INDEX|NIFTY SMLCAP 100'
+      unit: points
+    - id: nifty-next-50
+      instrument-key: 'NSE_INDEX|Nifty Next 50'
+      unit: points
+    - id: nifty-500-value-50
+      instrument-key: 'NSE_INDEX|Nifty500 Value 50'
+      unit: points
+    - id: nifty-it
+      instrument-key: 'NSE_INDEX|Nifty IT'
+      unit: points
+    - id: nifty-fmcg
+      instrument-key: 'NSE_INDEX|Nifty FMCG'
+      unit: points
+    - id: nifty-pharma
+      instrument-key: 'NSE_INDEX|Nifty Pharma'
+      unit: points
+    - id: nifty-metal
+      instrument-key: 'NSE_INDEX|Nifty Metal'
+      unit: points
+    - id: nifty-oil-and-gas
+      instrument-key: 'NSE_INDEX|NIFTY OIL AND GAS'
+      unit: points
+    - id: nifty-auto
+      instrument-key: 'NSE_INDEX|Nifty Auto'
+      unit: points
+    - id: fin-nifty
+      instrument-key: 'NSE_INDEX|Nifty Fin Service'
+      unit: points
+    - id: gift-nifty
+      instrument-key: 'GLOBAL_INDEX|SGX NIFTY'
+      unit: points
+      quote-freshness: 5m
+    - id: usd-inr
+      instrument-key: 'GLOBAL_INDICATOR|USDINR'
+      unit: INR
+      stream-only: true
+      quote-freshness: 3m
+      intraday-sparkline: true
+    - id: spx
+      instrument-key: 'GLOBAL_INDEX|^GSPC'
+      unit: points
+      quote-freshness: 3m
+    - id: ndx
+      instrument-key: 'GLOBAL_INDEX|IXIX'
+      unit: points
+      quote-freshness: 3m
+    - id: ftse
+      instrument-key: 'GLOBAL_INDEX|^FTSE'
+      unit: points
+      quote-freshness: 20m
+    - id: dax
+      instrument-key: 'GLOBAL_INDEX|^GDAXI'
+      unit: points
+      quote-freshness: 20m
+    - id: nikkei-225
+      instrument-key: 'GLOBAL_INDEX|^N225'
+      unit: points
+      quote-freshness: 20m
+    - id: wti
+      instrument-key: 'GLOBAL_INDICATOR|CLUSD'
+      unit: USD/bbl
+      stream-only: true
+      quote-freshness: 3m
+      intraday-sparkline: true
+    - id: reliance
+      instrument-key: 'NSE_EQ|INE002A01018'
+      unit: INR
+    - id: hdfcbank
+      instrument-key: 'NSE_EQ|INE040A01034'
+      unit: INR
+    - id: bhartiartl
+      instrument-key: 'NSE_EQ|INE397D01024'
+      unit: INR
+    - id: tcs
+      instrument-key: 'NSE_EQ|INE467B01029'
+      unit: INR
+    - id: icicibank
+      instrument-key: 'NSE_EQ|INE090A01021'
+      unit: INR
+    - id: infy
+      instrument-key: 'NSE_EQ|INE009A01021'
+      unit: INR
+    - id: sbin
+      instrument-key: 'NSE_EQ|INE062A01020'
+      unit: INR
+    - id: lt
+      instrument-key: 'NSE_EQ|INE018A01030'
+      unit: INR
+    - id: itc
+      instrument-key: 'NSE_EQ|INE154A01025'
+      unit: INR
+    - id: nse
+      instrument-key: 'BSE_EQ|INE721I01024'
+      display-name: National Stock Exchange of India Limited
+      unit: INR
+
+management:
+  prometheus.metrics.export.enabled: false
+  opentelemetry.enabled: false
+  tracing.export.enabled: false
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+mutual-funds:
+  base-url: ${MFNAV_BASE_URL:https://mfnav.in}
+  sync-enabled: ${MFNAV_SYNC_ENABLED:true}
+  initial-delay: ${MFNAV_INITIAL_DELAY:PT5S}
+  sync-interval: ${MFNAV_SYNC_INTERVAL:PT2H}
+  requests-per-minute: ${MFNAV_REQUESTS_PER_MINUTE:100}
+
+market-pulse:
+  ipo:
+    extraction:
+      enabled: ${IPO_EXTRACTION_ENABLED:true}
+      extractor-version: "1.0.0"
+      processing:
+        max-concurrent-documents: 2
+        page-batch-size: 20
+        progress-update-pages: 10
+        max-pages: 1500
+        job-timeout: 45m
+        reconciliation-interval: 15m
+      text:
+        normalize-unicode: true
+        remove-recurring-headers: true
+        remove-recurring-footers: true
+      ocr:
+        enabled: ${IPO_OCR_ENABLED:false}
+        language: eng
+        dpi: 250
+        max-concurrent-pages: 1
+        page-timeout: 90s
+        minimum-readable-characters: 80
+        executable: ${TESSERACT_PATH:tesseract}
+        max-pixels: 12000000
+      sections:
+        enabled: true
+        toc-search-pages: 30
+        minimum-confidence: 0.70
+        fuzzy-matching: true
+      tables:
+        enabled: true
+        preserve-coordinates: true
+        detect-continuations: true
+        minimum-confidence: 0.65
+      quality:
+        high-quality-threshold: 90
+        good-quality-threshold: 75
+        partial-quality-threshold: 60
+      search:
+        default-page-size: 20
+        max-page-size: 100
+      backfill:
+        enabled: false
+        batch-size: 5
+        batch-delay: 30s
+    documents:
+      enabled: ${IPO_DOCUMENTS_ENABLED:true}
+      admin-owners: ${IPO_DOCUMENT_ADMINS:}
+      storage:
+        provider: LOCAL
+        base-path: ${IPO_DOCUMENT_PATH:./data/ipo}
+        temporary-directory: .tmp
+      discovery:
+        enabled: true
+        upcoming-interval: 6h
+        open-interval: 2h
+        closed-interval: 24h
+        listed-interval: 24h
+        listed-tracking-days: 7
+      download:
+        max-concurrent: 3
+        connect-timeout: 15s
+        response-timeout: 120s
+        max-file-size: 150MB
+        max-redirects: 5
+        allowed-hosts: [www.sebi.gov.in, www.bseindia.com, www.bsesme.com, www.nseindia.com, nsearchives.nseindia.com, assets.upstox.com]
+      validation:
+        max-pages: 1500
+      retry:
+        max-attempts: 4
+        initial-delay: 2m
+        max-delay: 30m
+      processing:
+        enabled: true
+        polling-interval: 15s
+        batch-size: 5
+        lock-duration: 10m
+      backfill:
+        enabled: false
+        batch-size: 5
+        batch-delay: 30s
+      cleanup:
+        temporary-file-retention: 24h
+  ai:
+    models:
+      market-chat:
+        provider: ${MARKET_CHAT_PROVIDER:openai}
+        model-id: ${MARKET_CHAT_MODEL_ID:}
+        timeout: ${MARKET_CHAT_TIMEOUT:PT45S}
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      base-url: ${MARKET_CHAT_OPENAI_BASE_URL:https://api.openai.com/v1}
+
+chart-orders:
+  live-connections: "${CHART_ORDERS_LIVE_CONNECTIONS:}"
+
+portfolio:
+  owners-json: '${PORTFOLIO_OWNERS_JSON:{}}'
+  demo:
+    enabled: ${PORTFOLIO_DEMO:false}
+    pin: "${PORTFOLIO_DEMO_PIN:}"
+  groww:
+    sync-cron: '-'
+    local-owner-id: local
+    local-account-json: '{"provider": "GROWW", "accountId": "primary", "growwAuth": "${GROWW_AUTH_MODE:ACCESS_TOKEN}"}'
+  indmoney-oauth:
+    client-id: ${PORTFOLIO_INDMONEY_OAUTH_CLIENT_ID:}
+    client-secret: ${PORTFOLIO_INDMONEY_OAUTH_CLIENT_SECRET:}
+    encryption-key: ${PORTFOLIO_INDMONEY_OAUTH_KEY:}
+    callback-uri: ${PORTFOLIO_INDMONEY_OAUTH_CALLBACK_URI:http://localhost:5195/api/v1/portfolio/connections/indmoney/callback}
+  # Supply the PIN and broker tokens through private settings.
+  indmoney-preset:
+    demo-enabled: false
+    owners-json: >-
+      {
+        "local": {
+          "pinEnv": "PORTFOLIO_ACCESS_PIN",
+          "accounts": [
+            {"provider": "INDMONEY", "accountId": "primary", "tokenEnv": "INDSTOCKS_TOKEN"},
+            ${portfolio.groww.local-account-json}
+          ]
+        }
+      }
+
+---
+spring:
+  config:
+    activate:
+      on-profile: portfolio-indmoney
+
+portfolio.demo.enabled: ${portfolio.indmoney-preset.demo-enabled}
+portfolio.owners-json: ${portfolio.indmoney-preset.owners-json}

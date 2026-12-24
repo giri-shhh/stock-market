@@ -1,0 +1,61 @@
+otelcol.receiver.otlp "market" {
+  grpc {
+    endpoint = "0.0.0.0:4317"
+  }
+  http {
+    endpoint = "0.0.0.0:4318"
+  }
+  output {
+    traces = [otelcol.processor.batch.market.input]
+    logs   = [otelcol.exporter.loki.market.input]
+  }
+}
+
+otelcol.processor.batch "market" {
+  output {
+    traces = [otelcol.exporter.otlp.tempo.input]
+  }
+}
+
+otelcol.exporter.otlp "tempo" {
+  client {
+    endpoint = "tempo:4317"
+    tls {
+      insecure = true
+    }
+  }
+}
+
+otelcol.exporter.loki "market" {
+  forward_to = [loki.write.local.receiver]
+}
+
+loki.write "local" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
+
+// Keep trace and correlation IDs in the JSON body, never in the index.
+loki.source.file "trading" {
+  file_match {
+    enabled = true
+  }
+  targets    = [{"__path__" = "/var/log/trading/market.json", "job" = "trading"}]
+  forward_to = [loki.process.trading.receiver]
+}
+
+loki.process "trading" {
+  stage.json {
+    expressions = { timestamp = "", application = "", environment = "", level = "" }
+    drop_malformed = true
+  }
+  stage.timestamp {
+    source = "timestamp"
+    format = "RFC3339Nano"
+  }
+  stage.labels {
+    values = { application = "", environment = "", level = "" }
+  }
+  forward_to = [loki.write.local.receiver]
+}

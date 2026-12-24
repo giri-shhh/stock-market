@@ -1,0 +1,5 @@
+allprojects {
+  tasks.register("screenClasspath") {
+    doLast { new File(rootDir,"../tmp/sc-classpath.txt").text = sourceSets.main.runtimeClasspath.asPath }
+  }
+}

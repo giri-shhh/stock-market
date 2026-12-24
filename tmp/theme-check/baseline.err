@@ -1,0 +1,3603 @@
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/market-pulse/MarketPulseRoutes.test.tsx > keeps the selected trade when opening an old journal bookmark
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Trade Journal"
+
+Here are the accessible roles:
+
+  status:
+
+  Name "":
+  [36m<output />[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "Market Pulse":
+  [36m<header[39m
+    [33maria-label[39m=[32m"Market Pulse"[39m
+    [33mclass[39m=[32m"mp-app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Market Pulse":
+  [36m<a[39m
+    [33mclass[39m=[32m"mp-app-brand"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+  [36m/>[39m
+
+  Name "Overview":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+    [33mtitle[39m=[32m"Overview"[39m
+  [36m/>[39m
+
+  Name "Indices":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/indices"[39m
+    [33mtitle[39m=[32m"Indices"[39m
+  [36m/>[39m
+
+  Name "Stocks":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/stocks"[39m
+    [33mtitle[39m=[32m"Stocks"[39m
+  [36m/>[39m
+
+  Name "Forex":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/forex"[39m
+    [33mtitle[39m=[32m"Forex"[39m
+  [36m/>[39m
+
+  Name "Cryptos":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/cryptos"[39m
+    [33mtitle[39m=[32m"Cryptos"[39m
+  [36m/>[39m
+
+  Name "Commodities":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/commodities"[39m
+    [33mtitle[39m=[32m"Commodities"[39m
+  [36m/>[39m
+
+  Name "Mutual Funds":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/mutual-funds"[39m
+    [33mtitle[39m=[32m"Mutual Funds"[39m
+  [36m/>[39m
+
+  Name "IPOs":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/ipos"[39m
+    [33mtitle[39m=[32m"IPOs"[39m
+  [36m/>[39m
+
+  Name "News":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/news"[39m
+    [33mtitle[39m=[32m"News"[39m
+  [36m/>[39m
+
+  Name "Calendar":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/calendar"[39m
+    [33mtitle[39m=[32m"Calendar"[39m
+  [36m/>[39m
+
+  Name "Screener":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/screener"[39m
+    [33mtitle[39m=[32m"Screener"[39m
+  [36m/>[39m
+
+  Name "TradingView":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/tradingview-chart"[39m
+    [33mtitle[39m=[32m"TradingView"[39m
+  [36m/>[39m
+
+  Name "Order Flow":
+  [36m<a[39m
+    [33mhref[39m=[32m"/order-flow.html"[39m
+    [33mtitle[39m=[32m"Order Flow"[39m
+  [36m/>[39m
+
+  Name "Market Wars":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/market-wars"[39m
+    [33mtitle[39m=[32m"Market Wars"[39m
+  [36m/>[39m
+
+  Name "Portfolio":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/portfolio"[39m
+    [33mtitle[39m=[32m"Portfolio"[39m
+  [36m/>[39m
+
+  Name "Trade Journal":
+  [36m<a[39m
+    [33maria-current[39m=[32m"page"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/trade-journal"[39m
+    [33mtitle[39m=[32m"Trade Journal"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Open global search":
+  [36m<button[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"Open global search"[39m
+    [33mclass[39m=[32m"mp-search-trigger"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Unlock":
+  [36m<button[39m
+    [33mclass[39m=[32m"pf-button pf-button--primary"[39m
+    [33mtype[39m=[32m"submit"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Global search":
+  [36m<input[39m
+    [33maria-autocomplete[39m=[32m"list"[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+    [33maria-label[39m=[32m"Global search"[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mmaxlength[39m=[32m"120"[39m
+    [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+    [33mrole[39m=[32m"combobox"[39m
+    [33mspellcheck[39m=[32m"false"[39m
+    [33mtype[39m=[32m"text"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Market views":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"Market views"[39m
+    [33mclass[39m=[32m"view-navigation"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Markets":
+  [36m<h2 />[39m
+
+  Name "Research":
+  [36m<h2 />[39m
+
+  Name "Trading Tools":
+  [36m<h2 />[39m
+
+  Name "My Workspace":
+  [36m<h2 />[39m
+
+  Name "Unlock journal":
+  [36m<h2[39m
+    [33mid[39m=[32m"_r_1_-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"mp-app journal"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Unlock journal":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"_r_1_-heading"[39m
+    [33mclass[39m=[32m"pf-panel pf-unlock"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mid[39m=[32m"_r_1_-description"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<output>[39m
+      [0m/trade-journal/trades[0m
+      [0m?account=Manual&date=2026-11-25&tradeId=123[0m
+      [0m#details[0m
+    [36m</output>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"view-layout view-layout--header"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33maria-label[39m=[32m"Market Pulse"[39m
+        [33mclass[39m=[32m"mp-app-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"mp-app-brand"[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M244,56v64a12,12,0,0,1-24,0V85l-75.51,75.52a12,12,0,0,1-17,0L96,129,32.49,192.49a12,12,0,0,1-17-17l72-72a12,12,0,0,1,17,0L136,135l67-67H168a12,12,0,0,1,0-24h64A12,12,0,0,1,244,56Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [0mMarket Pulse[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-global-search"[39m
+          [33mdata-open[39m=[32m"false"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"Open global search"[39m
+            [33mclass[39m=[32m"mp-search-trigger"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"21"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"21"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-search-popover"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"mp-search-field"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-autocomplete[39m=[32m"list"[39m
+                [33maria-expanded[39m=[32m"false"[39m
+                [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+                [33maria-label[39m=[32m"Global search"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mmaxlength[39m=[32m"120"[39m
+                [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+                [33mrole[39m=[32m"combobox"[39m
+                [33mspellcheck[39m=[32m"false"[39m
+                [33mtype[39m=[32m"text"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<kbd[39m
+                [33maria-hidden[39m=[32m"true"[39m
+              [36m>[39m
+                [0mCtrl K[0m
+              [36m</kbd>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Market views"[39m
+        [33mclass[39m=[32m"view-navigation"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+          [33mtitle[39m=[32m"Overview"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"20"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"20"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M224,120v96a8,8,0,0,1-8,8H160a8,8,0,0,1-8-8V164a4,4,0,0,0-4-4H108a4,4,0,0,0-4,4v52a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V120a16,16,0,0,1,4.69-11.31l80-80a16,16,0,0,1,22.62,0l80,80A16,16,0,0,1,224,120Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mOverview[0m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"view-navigation-group"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mMarkets[0m
+          [36m</h2>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/indices"[39m
+            [33mtitle[39m=[32m"Indices"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span>[39m
+              [0mIndices[0m
+            [36m</span>[39m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/stocks"[39m
+            [33mtitle[39m=[32m"Stocks"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/MarketPulseRoutes.test.tsx:84:17
+     82|   </MemoryRouter>);
+     83|   expect(await screen.findByText('/trade-journal' + selection)).toBeIn…
+     84|   expect(screen.getByRole('heading', { name: 'Trade Journal' })).toBeV…
+       |                 ^
+     85|   expect(screen.getByRole('link', { name: 'Trade Journal', current: 'p…
+     86| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯
+
+ FAIL  src/features/market-pulse/MarketPulseRoutes.test.tsx > keeps one sidebar while navigating news, calendar, screener, and stock details
+TestingLibraryElementError: Unable to find an accessible element with the role "link" and name "Open calendar"
+
+Here are the accessible roles:
+
+  button:
+
+  Name "Go back":
+  [36m<button[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Go forward":
+  [36m<button[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Open global search":
+  [36m<button[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"Open global search"[39m
+    [33mclass[39m=[32m"mp-search-trigger"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "⌑ Saved":
+  [36m<button[39m
+    [33mclass[39m=[32m"mp-news-saved"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Top stories":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "India":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Global":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Earnings":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Commodities":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Crypto":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Economy":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "IPO":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Technology":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Market recap":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Market recap"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "Market Pulse":
+  [36m<header[39m
+    [33maria-label[39m=[32m"Market Pulse"[39m
+    [33mclass[39m=[32m"mp-app-header"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"mp-news-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Market Pulse":
+  [36m<a[39m
+    [33mclass[39m=[32m"mp-app-brand"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+  [36m/>[39m
+
+  Name "Overview":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+    [33mtitle[39m=[32m"Overview"[39m
+  [36m/>[39m
+
+  Name "Indices":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/indices"[39m
+    [33mtitle[39m=[32m"Indices"[39m
+  [36m/>[39m
+
+  Name "Stocks":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/stocks"[39m
+    [33mtitle[39m=[32m"Stocks"[39m
+  [36m/>[39m
+
+  Name "Forex":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/forex"[39m
+    [33mtitle[39m=[32m"Forex"[39m
+  [36m/>[39m
+
+  Name "Cryptos":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/cryptos"[39m
+    [33mtitle[39m=[32m"Cryptos"[39m
+  [36m/>[39m
+
+  Name "Commodities":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/commodities"[39m
+    [33mtitle[39m=[32m"Commodities"[39m
+  [36m/>[39m
+
+  Name "Mutual Funds":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/mutual-funds"[39m
+    [33mtitle[39m=[32m"Mutual Funds"[39m
+  [36m/>[39m
+
+  Name "IPOs":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/ipos"[39m
+    [33mtitle[39m=[32m"IPOs"[39m
+  [36m/>[39m
+
+  Name "News":
+  [36m<a[39m
+    [33maria-current[39m=[32m"page"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/news"[39m
+    [33mtitle[39m=[32m"News"[39m
+  [36m/>[39m
+
+  Name "Calendar":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/calendar"[39m
+    [33mtitle[39m=[32m"Calendar"[39m
+  [36m/>[39m
+
+  Name "Screener":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/screener"[39m
+    [33mtitle[39m=[32m"Screener"[39m
+  [36m/>[39m
+
+  Name "TradingView":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/tradingview-chart"[39m
+    [33mtitle[39m=[32m"TradingView"[39m
+  [36m/>[39m
+
+  Name "Order Flow":
+  [36m<a[39m
+    [33mhref[39m=[32m"/order-flow.html"[39m
+    [33mtitle[39m=[32m"Order Flow"[39m
+  [36m/>[39m
+
+  Name "Market Wars":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/market-wars"[39m
+    [33mtitle[39m=[32m"Market Wars"[39m
+  [36m/>[39m
+
+  Name "Portfolio":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/portfolio"[39m
+    [33mtitle[39m=[32m"Portfolio"[39m
+  [36m/>[39m
+
+  Name "Trade Journal":
+  [36m<a[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/trade-journal"[39m
+    [33mtitle[39m=[32m"Trade Journal"[39m
+  [36m/>[39m
+
+  Name "Market recap":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/news"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Global search":
+  [36m<input[39m
+    [33maria-autocomplete[39m=[32m"list"[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+    [33maria-label[39m=[32m"Global search"[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mmaxlength[39m=[32m"120"[39m
+    [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+    [33mrole[39m=[32m"combobox"[39m
+    [33mspellcheck[39m=[32m"false"[39m
+    [33mtype[39m=[32m"text"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Market views":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"Market views"[39m
+    [33mclass[39m=[32m"view-navigation"[39m
+  [36m/>[39m
+
+  Name "News filters":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"News filters"[39m
+    [33mclass[39m=[32m"mp-news-filters mp-feed-toolbar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Markets":
+  [36m<h2 />[39m
+
+  Name "Research":
+  [36m<h2 />[39m
+
+  Name "Trading Tools":
+  [36m<h2 />[39m
+
+  Name "My Workspace":
+  [36m<h2 />[39m
+
+  Name "Market Pulse · News Live":
+  [36m<h1[39m
+    [33mid[39m=[32m"mp-news-title"[39m
+  [36m/>[39m
+
+  Name "Market recap":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "Market Pulse · News Live":
+  [36m<main[39m
+    [33maria-labelledby[39m=[32m"mp-news-title"[39m
+    [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  searchbox:
+
+  Name "Search news":
+  [36m<input[39m
+    [33maria-label[39m=[32m"Search news"[39m
+    [33mplaceholder[39m=[32m"Search news"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Market quotes":
+  [36m<section[39m
+    [33maria-label[39m=[32m"Market quotes"[39m
+    [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "News stories":
+  [36m<section[39m
+    [33maria-label[39m=[32m"News stories"[39m
+    [33mclass[39m=[32m"mp-feed-grid"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  term:
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "High impact":
+  [36m<input[39m
+    [33mclass[39m=[32m"mp-news-switch"[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  article:
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  time:
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-11-25T15:00:00Z"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<button[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mGo back[0m
+    [36m</button>[39m
+    [36m<button[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mGo forward[0m
+    [36m</button>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"view-layout view-layout--header"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33maria-label[39m=[32m"Market Pulse"[39m
+        [33mclass[39m=[32m"mp-app-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"mp-app-brand"[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M244,56v64a12,12,0,0,1-24,0V85l-75.51,75.52a12,12,0,0,1-17,0L96,129,32.49,192.49a12,12,0,0,1-17-17l72-72a12,12,0,0,1,17,0L136,135l67-67H168a12,12,0,0,1,0-24h64A12,12,0,0,1,244,56Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [0mMarket Pulse[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-global-search"[39m
+          [33mdata-open[39m=[32m"false"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"Open global search"[39m
+            [33mclass[39m=[32m"mp-search-trigger"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"21"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"21"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-search-popover"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"mp-search-field"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-autocomplete[39m=[32m"list"[39m
+                [33maria-expanded[39m=[32m"false"[39m
+                [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+                [33maria-label[39m=[32m"Global search"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mmaxlength[39m=[32m"120"[39m
+                [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+                [33mrole[39m=[32m"combobox"[39m
+                [33mspellcheck[39m=[32m"false"[39m
+                [33mtype[39m=[32m"text"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<kbd[39m
+                [33maria-hidden[39m=[32m"true"[39m
+              [36m>[39m
+                [0mCtrl K[0m
+              [36m</kbd>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Market views"[39m
+        [33mclass[39m=[32m"view-navigation"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+          [33mtitle[39m=[32m"Overview"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"20"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"20"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M224,120v96a8,8,0,0,1-8,8H160a8,8,0,0,1-8-8V164a4,4,0,0,0-4-4H108a4,4,0,0,0-4,4v52a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V120a16,16,0,0,1,4.69-11.31l80-80a16,16,0,0,1,22.62,0l80,80A16,16,0,0,1,224,120Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mOverview[0m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"view-navigation-group"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mMarkets[0m
+          [36m</h2>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/indices"[39m
+            [33mtitle[39m=[32m"Indices"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span>[39m
+              [0mIndices[0m
+            [36m</span>[39m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/stocks"[39m
+            [33mtitle[39m=[32m"Stocks"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+             ...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/MarketPulseRoutes.test.tsx:388:26
+    386|   expect(links.getByRole('link', { name: 'News', current: 'page' })).t…
+    387|
+    388|   fireEvent.click(screen.getByRole('link', { name: 'Open calendar' }));
+       |                          ^
+    389|   expect(await screen.findByRole('heading', { name: 'Market Calendar',…
+    390|   fireEvent.change(screen.getByLabelText('Country'), { target: { value…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯
+
+ FAIL  src/features/market-pulse/NewsPage.test.tsx > shows ten distinct stories, keeps grouped stories out of headlines and preserves a broken image frame
+TestingLibraryElementError: Unable to find an accessible element with the role "region" and name "Featured stories"
+
+Here are the accessible roles:
+
+  status:
+
+  Name "URL query":
+  [36m<output[39m
+    [33maria-label[39m=[32m"URL query"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Back":
+  [36m<button />[39m
+
+  Name "Forward":
+  [36m<button />[39m
+
+  Name "⌑ Saved":
+  [36m<button[39m
+    [33mclass[39m=[32m"mp-news-saved"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Top stories":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "India":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Global":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Earnings":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Commodities":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Crypto":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Economy":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "IPO":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Technology":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 0":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 0"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 1":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 1"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 2":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 2"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 5":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 5"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 3":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 3"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 4":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 4"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 6":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 6"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 7":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 7"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 8":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 8"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 9":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 9"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 10":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 10"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Global market story 11":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Global market story 11"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "Market Pulse · News Live":
+  [36m<main[39m
+    [33maria-labelledby[39m=[32m"mp-news-title"[39m
+    [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"mp-news-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Market Pulse · News Live":
+  [36m<h1[39m
+    [33mid[39m=[32m"mp-news-title"[39m
+  [36m/>[39m
+
+  Name "Indian market story 0":
+  [36m<h2 />[39m
+
+  Name "Global market story 1":
+  [36m<h2 />[39m
+
+  Name "Indian market story 2":
+  [36m<h2 />[39m
+
+  Name "Global market story 5":
+  [36m<h2 />[39m
+
+  Name "Global market story 3":
+  [36m<h2 />[39m
+
+  Name "Indian market story 4":
+  [36m<h2 />[39m
+
+  Name "Indian market story 6":
+  [36m<h2 />[39m
+
+  Name "Global market story 7":
+  [36m<h2 />[39m
+
+  Name "Indian market story 8":
+  [36m<h2 />[39m
+
+  Name "Global market story 9":
+  [36m<h2 />[39m
+
+  Name "Indian market story 10":
+  [36m<h2 />[39m
+
+  Name "Global market story 11":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  searchbox:
+
+  Name "Search news":
+  [36m<input[39m
+    [33maria-label[39m=[32m"Search news"[39m
+    [33mplaceholder[39m=[32m"Search news"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Market quotes":
+  [36m<section[39m
+    [33maria-label[39m=[32m"Market quotes"[39m
+    [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "News stories":
+  [36m<section[39m
+    [33maria-label[39m=[32m"News stories"[39m
+    [33mclass[39m=[32m"mp-feed-grid"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  term:
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-status"[39m
+    [33mdata-status[39m=[32m"Stale"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "News filters":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"News filters"[39m
+    [33mclass[39m=[32m"mp-news-filters mp-feed-toolbar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "High impact":
+  [36m<input[39m
+    [33mclass[39m=[32m"mp-news-switch"[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  article:
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-breaking"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-minor"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  presentation:
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/0.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/1.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/2.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/5.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/3.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/4.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/6.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/7.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/8.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/9.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/10.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/11.jpg"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Indian market story 0":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/0"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 1":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/1"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 2":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/2"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 5":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/5"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 3":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/3"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 4":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/4"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 6":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/6"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 7":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/7"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 8":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/8"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 9":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/9"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 10":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/10"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Global market story 11":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/11"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  time:
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:30:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:29:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:28:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:25:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:27:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:26:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:24:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:23:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:22:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:21:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:20:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:19:00.000Z"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  emphasis:
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<output[39m
+      [33maria-label[39m=[32m"URL query"[39m
+    [36m/>[39m
+    [36m<button>[39m
+      [0mBack[0m
+    [36m</button>[39m
+    [36m<button>[39m
+      [0mForward[0m
+    [36m</button>[39m
+    [36m<main[39m
+      [33maria-labelledby[39m=[32m"mp-news-title"[39m
+      [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"mp-news-header"[39m
+      [36m>[39m
+        [36m<h1[39m
+          [33mid[39m=[32m"mp-news-title"[39m
+        [36m>[39m
+          [0mMarket Pulse [0m
+          [36m<span>[39m
+            [0m·[0m
+          [36m</span>[39m
+          [0m News [0m
+          [36m<i[39m
+            [33maria-label[39m=[32m"Live"[39m
+          [36m/>[39m
+        [36m</h1>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-header-controls"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"mp-news-search"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"19"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"19"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Search news"[39m
+              [33mplaceholder[39m=[32m"Search news"[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"mp-news-saved"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0m⌑ [0m
+            [36m<span>[39m
+              [0mSaved[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Market quotes"[39m
+        [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m>[39m
+        [36m<dl[39m
+          [33mclass[39m=[32m"mp-news-quotes"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"NIFTY 50 · Stale · 12:53:02 IST"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mNIFTY 50[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0m25,100.00[0m
+              [36m</strong>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-change mp-up"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mp-sr-only"[39m
+                [36m>[39m
+                  [0mSession change [0m
+                [36m</span>[39m
+                [0m+1.25%[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-status"[39m
+              [33mdata-status[39m=[32m"Stale"[39m
+            [36m>[39m
+              [0mStale[0m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"BANK NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBANK NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"GIFT NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGIFT NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"USD/INR · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mUSD/INR[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"Brent Crude, USD per barrel · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBrent[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mLoading…[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"MCX Gold, INR per 10 g · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGold[0m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-quote-unit"[39m
+              [36m>[39m
+                [0m MCX[0m
+              [36m</span>[39m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+        [36m</dl>[39m
+      [36m</section>[39m
+      [36m<nav[39m
+        [33maria-label[3...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/NewsPage.test.tsx:67:35
+     65|   await screen.findByRole('link', { name: first.title });
+     66|
+     67|   const editorial = within(screen.getByRole('region', { name: 'Feature…
+       |                                   ^
+     68|   const feed = within(screen.getByRole('region', { name: 'Latest headl…
+     69|   expect(editorial.getAllByRole('article')).toHaveLength(4);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯
+
+ FAIL  src/features/market-pulse/NewsPage.test.tsx > combines URL filters across the editorial and headline sections and restores them through history
+TestingLibraryElementError: Unable to find an accessible element with the role "combobox" and name "Sort stories"
+
+Here are the accessible roles:
+
+  status:
+
+  Name "URL query":
+  [36m<output[39m
+    [33maria-label[39m=[32m"URL query"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Back":
+  [36m<button />[39m
+
+  Name "Forward":
+  [36m<button />[39m
+
+  Name "⌑ Saved":
+  [36m<button[39m
+    [33mclass[39m=[32m"mp-news-saved"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Top stories":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "India":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Global":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Earnings":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Commodities":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Crypto":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Economy":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "IPO":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Technology":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 0":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 0"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 2":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 2"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 4":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 4"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 6":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 6"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 8":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 8"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Bookmark Indian market story 10":
+  [36m<button[39m
+    [33maria-label[39m=[32m"Bookmark Indian market story 10"[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"mp-feed-save"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "Market Pulse · News Live":
+  [36m<main[39m
+    [33maria-labelledby[39m=[32m"mp-news-title"[39m
+    [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"mp-news-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Market Pulse · News Live":
+  [36m<h1[39m
+    [33mid[39m=[32m"mp-news-title"[39m
+  [36m/>[39m
+
+  Name "Indian market story 0":
+  [36m<h2 />[39m
+
+  Name "Indian market story 2":
+  [36m<h2 />[39m
+
+  Name "Indian market story 4":
+  [36m<h2 />[39m
+
+  Name "Indian market story 6":
+  [36m<h2 />[39m
+
+  Name "Indian market story 8":
+  [36m<h2 />[39m
+
+  Name "Indian market story 10":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  searchbox:
+
+  Name "Search news":
+  [36m<input[39m
+    [33maria-label[39m=[32m"Search news"[39m
+    [33mplaceholder[39m=[32m"Search news"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m"tcs"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Market quotes":
+  [36m<section[39m
+    [33maria-label[39m=[32m"Market quotes"[39m
+    [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "News stories":
+  [36m<section[39m
+    [33maria-label[39m=[32m"News stories"[39m
+    [33mclass[39m=[32m"mp-feed-grid"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  term:
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  Name "":
+  [36m<dt />[39m
+
+  --------------------------------------------------
+  definition:
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-status"[39m
+    [33mdata-status[39m=[32m"Stale"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<dd[39m
+    [33mclass[39m=[32m"mp-news-quote-values"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "News filters":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"News filters"[39m
+    [33mclass[39m=[32m"mp-news-filters mp-feed-toolbar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "High impact":
+  [36m<input[39m
+    [33mclass[39m=[32m"mp-news-switch"[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  article:
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-breaking"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-major"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<article[39m
+    [33mclass[39m=[32m"mp-feed-card mp-feed-standard"[39m
+    [33mtabindex[39m=[32m"0"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  presentation:
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/0.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/2.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/4.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/6.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/8.jpg"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<img[39m
+    [33malt[39m=[32m""[39m
+    [33mloading[39m=[32m"lazy"[39m
+    [33mreferrerpolicy[39m=[32m"no-referrer"[39m
+    [33msrc[39m=[32m"https://example.test/story/10.jpg"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Indian market story 0":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/0"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 2":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/2"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 4":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/4"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 6":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/6"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 8":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/8"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  Name "Indian market story 10":
+  [36m<a[39m
+    [33mhref[39m=[32m"https://example.test/story/10"[39m
+    [33mrel[39m=[32m"noreferrer"[39m
+    [33mtarget[39m=[32m"_blank"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  time:
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:30:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:28:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:26:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:24:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:22:00.000Z"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<time[39m
+    [33mdatetime[39m=[32m"2026-12-01T04:20:00.000Z"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  emphasis:
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  Name "":
+  [36m<em />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<output[39m
+      [33maria-label[39m=[32m"URL query"[39m
+    [36m>[39m
+      [0m?category=earnings&q=tcs[0m
+    [36m</output>[39m
+    [36m<button>[39m
+      [0mBack[0m
+    [36m</button>[39m
+    [36m<button>[39m
+      [0mForward[0m
+    [36m</button>[39m
+    [36m<main[39m
+      [33maria-labelledby[39m=[32m"mp-news-title"[39m
+      [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"mp-news-header"[39m
+      [36m>[39m
+        [36m<h1[39m
+          [33mid[39m=[32m"mp-news-title"[39m
+        [36m>[39m
+          [0mMarket Pulse [0m
+          [36m<span>[39m
+            [0m·[0m
+          [36m</span>[39m
+          [0m News [0m
+          [36m<i[39m
+            [33maria-label[39m=[32m"Live"[39m
+          [36m/>[39m
+        [36m</h1>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-header-controls"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"mp-news-search"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"19"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"19"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Search news"[39m
+              [33mplaceholder[39m=[32m"Search news"[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m"tcs"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"mp-news-saved"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0m⌑ [0m
+            [36m<span>[39m
+              [0mSaved[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Market quotes"[39m
+        [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m>[39m
+        [36m<dl[39m
+          [33mclass[39m=[32m"mp-news-quotes"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"NIFTY 50 · Stale · 12:53:02 IST"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mNIFTY 50[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0m25,100.00[0m
+              [36m</strong>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-change mp-up"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mp-sr-only"[39m
+                [36m>[39m
+                  [0mSession change [0m
+                [36m</span>[39m
+                [0m+1.25%[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-status"[39m
+              [33mdata-status[39m=[32m"Stale"[39m
+            [36m>[39m
+              [0mStale[0m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"BANK NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBANK NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"GIFT NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGIFT NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"USD/INR · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mUSD/INR[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"Brent Crude, USD per barrel · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBrent[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mLoading…[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"MCX Gold, INR per 10 g · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGold[0m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-quote-unit"[39m
+              [36m>[39m
+                [0m MCX[0m
+              [36m</span>[39m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+        [36m</dl>[39m
+      [3...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/NewsPage.test.tsx:96:17
+     94|   expect(screen.getByRole('button', { name: 'Earnings' })).toHaveAttri…
+     95|   expect(screen.getByRole('checkbox', { name: 'High impact' })).not.to…
+     96|   expect(screen.getByRole('combobox', { name: 'Sort stories' })).toHav…
+       |                 ^
+     97|   expect(story(8)).toBeVisible();
+     98|   expect(screen.queryByText(articles[1].title)).toBeNull();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯
+
+ FAIL  src/features/market-pulse/NewsPage.test.tsx > remembers bookmarks and a user-edited watchlist across visits
+TestingLibraryElementError: Unable to find an element with the text: My watchlist. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<output[39m
+      [33maria-label[39m=[32m"URL query"[39m
+    [36m/>[39m
+    [36m<button>[39m
+      [0mBack[0m
+    [36m</button>[39m
+    [36m<button>[39m
+      [0mForward[0m
+    [36m</button>[39m
+    [36m<main[39m
+      [33maria-labelledby[39m=[32m"mp-news-title"[39m
+      [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"mp-news-header"[39m
+      [36m>[39m
+        [36m<h1[39m
+          [33mid[39m=[32m"mp-news-title"[39m
+        [36m>[39m
+          [0mMarket Pulse [0m
+          [36m<span>[39m
+            [0m·[0m
+          [36m</span>[39m
+          [0m News [0m
+          [36m<i[39m
+            [33maria-label[39m=[32m"Live"[39m
+          [36m/>[39m
+        [36m</h1>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-header-controls"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"mp-news-search"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"19"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"19"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Search news"[39m
+              [33mplaceholder[39m=[32m"Search news"[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"mp-news-saved"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0m⌑ [0m
+            [36m<span>[39m
+              [0mSaved[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Market quotes"[39m
+        [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m>[39m
+        [36m<dl[39m
+          [33mclass[39m=[32m"mp-news-quotes"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"NIFTY 50 · Stale · 12:53:02 IST"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mNIFTY 50[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0m25,100.00[0m
+              [36m</strong>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-change mp-up"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mp-sr-only"[39m
+                [36m>[39m
+                  [0mSession change [0m
+                [36m</span>[39m
+                [0m+1.25%[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-status"[39m
+              [33mdata-status[39m=[32m"Stale"[39m
+            [36m>[39m
+              [0mStale[0m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"BANK NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBANK NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"GIFT NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGIFT NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"USD/INR · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mUSD/INR[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"Brent Crude, USD per barrel · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBrent[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"MCX Gold, INR per 10 g · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGold[0m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-quote-unit"[39m
+              [36m>[39m
+                [0m MCX[0m
+              [36m</span>[39m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+        [36m</dl>[39m
+      [36m</section>[39m
+      [36m<nav[39m
+        [33maria-label...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/NewsPage.test.tsx:134:26
+    132|   expect(button).toHaveAttribute('aria-pressed', 'true');
+    133|
+    134|   fireEvent.click(screen.getByText('My watchlist'));
+       |                          ^
+    135|   fireEvent.change(screen.getByLabelText('Watchlist tickers'), { targe…
+    136|   fireEvent.click(screen.getByRole('button', { name: 'Save tickers' })…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯
+
+ FAIL  src/features/market-pulse/NewsPage.test.tsx > keeps quotes and upcoming events usable when the news request fails
+TestingLibraryElementError: Unable to find an element with the text: No structured catalyst data available.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<output[39m
+      [33maria-label[39m=[32m"URL query"[39m
+    [36m/>[39m
+    [36m<button>[39m
+      [0mBack[0m
+    [36m</button>[39m
+    [36m<button>[39m
+      [0mForward[0m
+    [36m</button>[39m
+    [36m<main[39m
+      [33maria-labelledby[39m=[32m"mp-news-title"[39m
+      [33mclass[39m=[32m"mp-news mp-news-feed-page"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"mp-news-header"[39m
+      [36m>[39m
+        [36m<h1[39m
+          [33mid[39m=[32m"mp-news-title"[39m
+        [36m>[39m
+          [0mMarket Pulse [0m
+          [36m<span>[39m
+            [0m·[0m
+          [36m</span>[39m
+          [0m News [0m
+          [36m<i[39m
+            [33maria-label[39m=[32m"Live"[39m
+          [36m/>[39m
+        [36m</h1>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-header-controls"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"mp-news-search"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"19"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"19"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<input[39m
+              [33maria-label[39m=[32m"Search news"[39m
+              [33mplaceholder[39m=[32m"Search news"[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"mp-news-saved"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0m⌑ [0m
+            [36m<span>[39m
+              [0mSaved[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"Market quotes"[39m
+        [33mclass[39m=[32m"mp-news-quote-scroll"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m>[39m
+        [36m<dl[39m
+          [33mclass[39m=[32m"mp-news-quotes"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"NIFTY 50 · Stale · 12:53:02 IST"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mNIFTY 50[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0m25,100.00[0m
+              [36m</strong>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-change mp-up"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mp-sr-only"[39m
+                [36m>[39m
+                  [0mSession change [0m
+                [36m</span>[39m
+                [0m+1.25%[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-status"[39m
+              [33mdata-status[39m=[32m"Stale"[39m
+            [36m>[39m
+              [0mStale[0m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"BANK NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBANK NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"GIFT NIFTY · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGIFT NIFTY[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"USD/INR · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mUSD/INR[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"Brent Crude, USD per barrel · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mBrent[0m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-news-quote"[39m
+            [33mtitle[39m=[32m"MCX Gold, INR per 10 g · Unavailable"[39m
+          [36m>[39m
+            [36m<dt>[39m
+              [0mGold[0m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-quote-unit"[39m
+              [36m>[39m
+                [0m MCX[0m
+              [36m</span>[39m
+            [36m</dt>[39m
+            [36m<dd[39m
+              [33mclass[39m=[32m"mp-news-quote-values"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mp-news-meta"[39m
+              [36m>[39m
+                [0mUnavailable[0m
+              [36m</span>[39m
+            [36m</dd>[39m
+          [36m</div>[39m
+        [36m</dl>[39m
+      [36m</section>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"News filters"[39m
+        [33mclass[39m=[32m"mp-news-filters mp-feed-toolbar"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-categories"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"true"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mTop stories[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mIndia[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mGlobal[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mEarnings[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mCommodities[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mCrypto[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mEconomy[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mIPO[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-pressed[39m=[32m"false"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mTechnology[0m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-news-sort-filters"[39m
+        [36m>[39m
+          [36m<label>[39m
+            [0mHigh impact [0m
+            [36m<input[39m
+              [33mclass[39m=[32m"mp-news-switch"[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"mp-feed-sort"[39m
+          [36m>[39m
+            [0mSort by [0m
+            [36m<strong>[39m
+              [0mImpact[0m
+            [36m</strong>[39m
+            [36m<svg[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"14"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"14"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</nav>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"mp-news-state"[39m
+      [36m>[39m
+        [0mMarket news is temporarily unavailable. [0m
+        [36m<button[39m
+          [33mclass[39m=[32m"mp-news-text-button"[39m
+        [36m>[39m
+          [0mRetry news[0m
+        [36m</button>[39m
+      [36m</p>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/market-pulse/NewsPage.test.tsx:157:17
+    155|   expect(quotes.getByText('Stale')).toBeVisible();
+    156|   expect(quotes.getAllByText('Unavailable')).toHaveLength(5);
+    157|   expect(screen.getByText('No structured catalyst data available.')).t…
+       |                 ^
+    158|   expect(screen.getByText('18:00 IST')).toBeVisible();
+    159|   expect(screen.getByText('All day')).toBeVisible();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯
+
+ FAIL  src/features/market-pulse/TradingViewChartPage.test.tsx > TradingView Chart > uses supported spot intervals and delivers volume updates to the same chart
+TestingLibraryElementError: Unable to find role="option" and name "BTC/INR"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"view-layout view-layout--header"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33maria-label[39m=[32m"Market Pulse"[39m
+        [33mclass[39m=[32m"mp-app-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"mp-app-brand"[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M244,56v64a12,12,0,0,1-24,0V85l-75.51,75.52a12,12,0,0,1-17,0L96,129,32.49,192.49a12,12,0,0,1-17-17l72-72a12,12,0,0,1,17,0L136,135l67-67H168a12,12,0,0,1,0-24h64A12,12,0,0,1,244,56Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [0mMarket Pulse[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-global-search"[39m
+          [33mdata-open[39m=[32m"false"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"Open global search"[39m
+            [33mclass[39m=[32m"mp-search-trigger"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"21"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"21"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-search-popover"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"mp-search-field"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-autocomplete[39m=[32m"list"[39m
+                [33maria-expanded[39m=[32m"false"[39m
+                [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+                [33maria-label[39m=[32m"Global search"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mmaxlength[39m=[32m"120"[39m
+                [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+                [33mrole[39m=[32m"combobox"[39m
+                [33mspellcheck[39m=[32m"false"[39m
+                [33mtype[39m=[32m"text"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<kbd[39m
+                [33maria-hidden[39m=[32m"true"[39m
+              [36m>[39m
+                [0mCtrl K[0m
+              [36m</kbd>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Market views"[39m
+        [33mclass[39m=[32m"view-navigation"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+          [33mtitle[39m=[32m"Overview"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"20"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"20"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M224,120v96a8,8,0,0,1-8,8H160a8,8,0,0,1-8-8V164a4,4,0,0,0-4-4H108a4,4,0,0,0-4,4v52a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V120a16,16,0,0,1,4.69-11.31l80-80a16,16,0,0,1,22.62,0l80,80A16,16,0,0,1,224,120Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mOverview[0m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"view-navigation-group"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mMarkets[0m
+          [36m</h2>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/indices"[39m
+            [33mtitle[39m=[32m"Indices"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span>[39m
+              [0mIndices[0m
+            [36m</span>[39m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/stocks"[39m
+            [33mtitle[39m=[32m"Stocks"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"view-layout view-layout--header"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33maria-label[39m=[32m"Market Pulse"[39m
+        [33mclass[39m=[32m"mp-app-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"mp-app-brand"[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M244,56v64a12,12,0,0,1-24,0V85l-75.51,75.52a12,12,0,0,1-17,0L96,129,32.49,192.49a12,12,0,0,1-17-17l72-72a12,12,0,0,1,17,0L136,135l67-67H168a12,12,0,0,1,0-24h64A12,12,0,0,1,244,56Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [0mMarket Pulse[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mp-global-search"[39m
+          [33mdata-open[39m=[32m"false"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"Open global search"[39m
+            [33mclass[39m=[32m"mp-search-trigger"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"21"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"21"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mp-search-popover"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"mp-search-field"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-autocomplete[39m=[32m"list"[39m
+                [33maria-expanded[39m=[32m"false"[39m
+                [33maria-keyshortcuts[39m=[32m"Control+K"[39m
+                [33maria-label[39m=[32m"Global search"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mmaxlength[39m=[32m"120"[39m
+                [33mplaceholder[39m=[32m"Search stocks, indices, mutual funds, and IPOs"[39m
+                [33mrole[39m=[32m"combobox"[39m
+                [33mspellcheck[39m=[32m"false"[39m
+                [33mtype[39m=[32m"text"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<kbd[39m
+                [33maria-hidden[39m=[32m"true"[39m
+              [36m>[39m
+                [0mCtrl K[0m
+              [36m</kbd>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Market views"[39m
+        [33mclass[39m=[32m"view-navigation"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/"[39m
+          [33mtitle[39m=[32m"Overview"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"20"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"20"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M224,120v96a8,8,0,0,1-8,8H160a8,8,0,0,1-8-8V164a4,4,0,0,0-4-4H108a4,4,0,0,0-4,4v52a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V120a16,16,0,0,1,4.69-11.31l80-80a16,16,0,0,1,22.62,0l80,80A16,16,0,0,1,224,120Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mOverview[0m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"view-navigation-group"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mMarkets[0m
+          [36m</h2>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/indices"[39m
+            [33mtitle[39m=[32m"Indices"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span>[39m
+              [0mIndices[0m
+            [36m</span>[39m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/stocks"[39m
+            [33mtitle[39m=[32m"Stocks"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/market-pulse/TradingViewChartPage.test.tsx:82:18
+     80|   it('uses supported spot intervals and delivers volume updates to the…
+     81|     openChart((url) => url.startsWith(endpoints.btc) ? [spotCandle] : …
+     82|     await screen.findByRole('option', { name: 'BTC/INR' });
+       |                  ^
+     83|     fireEvent.change(screen.getByLabelText('Chart instrument'), { targ…
+     84|     expect(screen.queryByRole('option', { name: '5m' })).toBeNull();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+

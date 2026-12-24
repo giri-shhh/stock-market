@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" role="img" aria-labelledby="title desc">
+<title id="title">AI chat and WhatsApp delivery</title>
+<desc id="desc">Chat confirms completion after a database write. WhatsApp confirms submission first and receives delivery status in a later callback.</desc>
+<rect x="0" y="0" width="1500" height="1020" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<rect x="44" y="30" width="4" height="12" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="51" y="24" width="4" height="18" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="58" y="19" width="4" height="23" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="77" y="40" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">MARKEWS   /   TRADING</text>
+<text x="1148.44" y="40" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#526B7D">REQUEST SEQUENCES     /     06    OF    06</text>
+<text x="42" y="92" style="font: 700 41px Segoe UI,Arial,sans-serif;fill:#112D43">AI chat and WhatsApp delivery</text>
+<text x="44" y="127" style="font: 400 20px Segoe UI,Arial,sans-serif;fill:#385366">Chat confirms completion after a database write. WhatsApp confirms submission first and receives delivery status in a later callback.</text>
+<polyline points="44,150 1456,150" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="190" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">01   /   POST /api/ai/chat</text>
+<rect x="50" y="212" width="162" height="77" rx="9" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="74.18" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#145DA3">Market Pulse</text>
+<text x="90.19" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">PIN session</text>
+<polyline points="131,289 131,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="226" y="212" width="162" height="77" rx="9" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="273.24" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#006E69">Trading</text>
+<text x="252.76" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">Spring AI client</text>
+<polyline points="307,289 307,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="402" y="212" width="162" height="77" rx="9" fill="#F2EEFC" stroke="none" stroke-width="1.3"/>
+<text x="438.76" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="447.69" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">ChatStore</text>
+<polyline points="483,289 483,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="578" y="212" width="162" height="77" rx="9" fill="#FEF2E2" stroke="none" stroke-width="1.3"/>
+<text x="626.21" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#9A5216">OpenAI</text>
+<text x="621.88" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">Model API</text>
+<polyline points="659,289 659,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="135.59091796874998" y="306" width="166.81816406250002" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="141.59" y="324" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#145DA3">Message and session</text>
+<polyline points="131,336 307,336" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="307.00,336.00 298.13,340.62 298.13,331.38" fill="#145DA3"/>
+<rect x="293.8304443359375" y="361" width="202.33911132812503" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="299.83" y="379" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Open owner conversation</text>
+<polyline points="307,391 483,391" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="483.00,391.00 474.13,395.62 474.13,386.38" fill="#006E69"/>
+<rect x="322.741455078125" y="416" width="144.51708984375003" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="328.74" y="434" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#6249A0">Recent exchanges</text>
+<polyline points="483,446 307,446" stroke="#6249A0" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="307.00,446.00 315.87,441.38 315.87,450.62" fill="#6249A0"/>
+<rect x="152.3087646484375" y="471" width="133.38247070312502" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="158.31" y="489" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">SSE start with ID</text>
+<polyline points="307,501 131,501" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="131.00,501.00 139.87,496.38 139.87,505.62" fill="#006E69"/>
+<rect x="333.4398193359375" y="526" width="299.12036132812506" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="339.44" y="544" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">OpenAiChatProvider sends the prompt</text>
+<polyline points="307,556 659,556" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="659.00,556.00 650.13,560.62 650.13,551.38" fill="#006E69"/>
+<rect x="433.026611328125" y="581" width="99.94677734375001" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="439.03" y="599" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#9A5216">Text chunks</text>
+<polyline points="659,611 307,611" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="307.00,611.00 315.87,606.38 315.87,615.62" fill="#9A5216"/>
+<rect x="152.8499755859375" y="636" width="132.300048828125" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="158.85" y="654" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">SSE delta events</text>
+<polyline points="307,666 131,666" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="131.00,666.00 139.87,661.38 139.87,670.62" fill="#006E69"/>
+<rect x="300.2851806640625" y="691" width="189.429638671875" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="306.29" y="709" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Append completed turn</text>
+<polyline points="307,721 483,721" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="483.00,721.00 474.13,725.62 474.13,716.38" fill="#006E69"/>
+<rect x="140.7364013671875" y="746" width="156.527197265625" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="146.74" y="764" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">SSE done after save</text>
+<polyline points="307,776 131,776" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="131.00,776.00 139.87,771.38 139.87,780.62" fill="#006E69"/>
+<rect x="44" y="810" width="702" height="131" rx="9" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="61" y="836" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">COMPLETION   /   ChatController</text>
+<text x="61" y="863" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">market_chat_conversations retains 20 completed exchanges per conversation.</text>
+<text x="61" y="886" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">ChatService includes up to eight in the 24,000-character input budget. A failed</text>
+<text x="61" y="909" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">stream sends error and leaves the partial reply out of saved context.</text>
+<text x="754" y="190" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#9A5216">02   /   /api/v1/whatsapp/messages   +   /api/v1/whatsapp/webhook</text>
+<rect x="760" y="212" width="162" height="77" rx="9" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="799.97" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#145DA3">API caller</text>
+<text x="800.78" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">HTTP client</text>
+<polyline points="841,289 841,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="936" y="212" width="162" height="77" rx="9" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="983.24" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#006E69">Trading</text>
+<text x="954.62" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">WhatsAppService</text>
+<polyline points="1017,289 1017,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="1112" y="212" width="162" height="77" rx="9" fill="#F2EEFC" stroke="none" stroke-width="1.3"/>
+<text x="1148.76" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="1141.29" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">Message store</text>
+<polyline points="1193,289 1193,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="1288" y="212" width="162" height="77" rx="9" fill="#FEF2E2" stroke="none" stroke-width="1.3"/>
+<text x="1346.57" y="244" style="font: 700 18.5px Segoe UI,Arial,sans-serif;fill:#9A5216">Meta</text>
+<text x="1333.02" y="269" style="font: 400 16.2px Segoe UI,Arial,sans-serif;fill:#385366">Graph API</text>
+<polyline points="1369,289 1369,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="868.83115234375" y="306" width="120.33769531250002" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="874.83" y="324" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#145DA3">POST message</text>
+<polyline points="841,336 1017,336" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1017.00,336.00 1008.13,340.62 1008.13,331.38" fill="#145DA3"/>
+<rect x="1030.773095703125" y="361" width="324.45380859375" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1036.77" y="379" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">MetaWhatsAppClient submits the payload</text>
+<polyline points="1017,391 1369,391" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1369.00,391.00 1360.13,395.62 1360.13,386.38" fill="#006E69"/>
+<rect x="1089.4427490234375" y="416" width="207.11450195312503" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1095.44" y="434" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#9A5216">Accepted with message ID</text>
+<polyline points="1369,446 1017,446" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="1017.00,446.00 1025.87,441.38 1025.87,450.62" fill="#9A5216"/>
+<rect x="1060.199951171875" y="471" width="89.60009765625001" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1066.2" y="489" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Save SENT</text>
+<polyline points="1017,501 1193,501" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1193.00,501.00 1184.13,505.62 1184.13,496.38" fill="#006E69"/>
+<rect x="857.839794921875" y="526" width="142.32041015625" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="863.84" y="544" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Submission result</text>
+<polyline points="1017,556 841,556" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="841.00,556.00 849.87,551.38 849.87,560.62" fill="#006E69"/>
+<rect x="1089.605908203125" y="581" width="206.78818359375003" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1095.61" y="599" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#9A5216">Signed POST to /webhook</text>
+<polyline points="1369,611 1017,611" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1017.00,611.00 1025.87,606.38 1025.87,615.62" fill="#9A5216"/>
+<rect x="1020.3294189453125" y="636" width="169.341162109375" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1026.33" y="654" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Update delivery state</text>
+<polyline points="1017,666 1193,666" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1193.00,666.00 1184.13,670.62 1184.13,661.38" fill="#006E69"/>
+<rect x="1038.599267578125" y="691" width="132.80146484375" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1044.6" y="709" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#6249A0">Write confirmed</text>
+<polyline points="1193,721 1017,721" stroke="#6249A0" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="1017.00,721.00 1025.87,716.38 1025.87,725.62" fill="#6249A0"/>
+<rect x="1075.1324951171875" y="746" width="235.73500976562502" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<text x="1081.13" y="764" style="font: 600 16.3px Segoe UI,Arial,sans-serif;fill:#006E69">Acknowledge verified callback</text>
+<polyline points="1017,776 1369,776" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="6 5"/>
+<polygon points="1369.00,776.00 1360.13,780.62 1360.13,771.38" fill="#006E69"/>
+<rect x="754" y="810" width="702" height="131" rx="9" fill="#FEF2E2" stroke="none" stroke-width="1.3"/>
+<text x="771" y="836" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#9A5216">CALLBACK   /   WhatsAppWebhookController</text>
+<text x="771" y="863" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">GET verifies the subscription challenge. POST checks the HMAC-SHA256 signature</text>
+<text x="771" y="886" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">against the raw bytes. WhatsAppWebhookProcessor passes delivery updates and</text>
+<text x="771" y="909" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">inbound text IDs to WhatsAppMessageService for storage in whatsapp_messages.</text>
+<polyline points="750,211 750,790" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<polyline points="44,963 1456,963" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="993" style="font: 600 15.8px Segoe UI,Arial,sans-serif;fill:#526B7D">SOURCE   /   chat/   /   portfolio/PortfolioAccess.java   /   controller/WhatsAppController.java   /   webhook/   /   service/WhatsAppMessageService.java</text>
+<text x="1364.6" y="993" style="font: 700 15.5px Segoe UI,Arial,sans-serif;fill:#526B7D">17 DEC 2026</text>
+</svg>

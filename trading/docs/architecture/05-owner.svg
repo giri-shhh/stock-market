@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" role="img" aria-labelledby="title desc">
+<title id="title">Portfolio, broker connections and journal</title>
+<desc id="desc">PortfolioAccess resolves an owner for each protected call. The session lives in this JVM, while account records survive restarts in MongoDB.</desc>
+<rect x="0" y="0" width="1500" height="1020" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<rect x="44" y="30" width="4" height="12" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="51" y="24" width="4" height="18" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="58" y="19" width="4" height="23" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="77" y="40" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">MARKEWS   /   TRADING</text>
+<text x="1190.29" y="40" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#526B7D">OWNER ACCESS     /     05    OF    06</text>
+<text x="42" y="92" style="font: 700 41px Segoe UI,Arial,sans-serif;fill:#112D43">Portfolio, broker connections and journal</text>
+<text x="44" y="127" style="font: 400 20px Segoe UI,Arial,sans-serif;fill:#385366">PortfolioAccess resolves an owner for each protected call. The session lives in this JVM, while account records survive restarts in MongoDB.</text>
+<polyline points="44,150 1456,150" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<rect x="44" y="176" width="274" height="118" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="186" width="4" height="98" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="62" y="217.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Unlock</text>
+<text x="62" y="243.0" style="font: 400 15.12px Consolas,monospace;fill:#385366">POST /api/v1/portfolio/unlock</text>
+<text x="62" y="267.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">X-Portfolio-Pin</text>
+<rect x="354" y="176" width="369" height="118" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="355" y="186" width="4" height="98" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="372" y="217.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">PortfolioSessionController</text>
+<text x="372" y="243.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">PortfolioAccess checks the PIN and</text>
+<text x="372" y="267.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">limits failed attempts to five in 15 min.</text>
+<polyline points="319,235.0 352,235.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="352.00,235.00 343.13,239.62 343.13,230.38" fill="#526B7D"/>
+<rect x="759" y="176" width="337" height="118" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="186" width="4" height="98" rx="2" fill="#112D43" stroke="none" stroke-width="1.3"/>
+<text x="777" y="217.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#112D43">In-memory session</text>
+<text x="777" y="243.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">The token expires after eight hours.</text>
+<text x="777" y="267.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Lock or restart revokes access.</text>
+<polyline points="724,235.0 757,235.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,235.00 748.13,239.62 748.13,230.38" fill="#526B7D"/>
+<rect x="1132" y="176" width="324" height="118" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1133" y="186" width="4" height="98" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1150" y="217.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Protected requests</text>
+<text x="1150" y="243.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">X-Portfolio-Session</text>
+<text x="1150" y="267.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Portfolio, journal, chat and US sync</text>
+<polyline points="1097,235.0 1130,235.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1130.00,235.00 1121.13,239.62 1121.13,230.38" fill="#526B7D"/>
+<text x="44" y="336" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">OWNER-SCOPED DATA FLOWS</text>
+<text x="1131.15" y="336" style="font: 600 17px Segoe UI,Arial,sans-serif;fill:#526B7D">Portfolio paths start with /api/v1/portfolio</text>
+<rect x="44" y="355" width="274" height="130" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="365" width="4" height="110" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="402.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Broker reads</text>
+<text x="62" y="428.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Upstox, CoinDCX, Groww</text>
+<text x="62" y="452.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and INDmoney accounts</text>
+<rect x="354" y="355" width="369" height="130" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="355" y="365" width="4" height="110" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="372" y="389.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">PortfolioService</text>
+<text x="372" y="415.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">PortfolioProviders fetches by account</text>
+<text x="372" y="439.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and scope on refresh. Failures retain</text>
+<text x="372" y="463.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">the last successful snapshot.</text>
+<polyline points="319,420.0 352,420.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="352.00,420.00 343.13,424.62 343.13,415.38" fill="#526B7D"/>
+<rect x="759" y="355" width="337" height="130" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="365" width="4" height="110" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="389.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">PortfolioStore</text>
+<text x="777" y="415.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">portfolio_scopes</text>
+<text x="777" y="439.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">portfolio_accounts</text>
+<text x="777" y="463.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">portfolio_valuations</text>
+<polyline points="724,420.0 757,420.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,420.00 748.13,424.62 748.13,415.38" fill="#526B7D"/>
+<rect x="1132" y="355" width="324" height="130" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1133" y="365" width="4" height="110" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1150" y="389.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">PortfolioReadModel</text>
+<text x="1150" y="415.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Dashboard, allocation, holdings,</text>
+<text x="1150" y="439.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">positions and summary.</text>
+<text x="1150" y="463.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Valuations run at 18:30 IST.</text>
+<polyline points="1097,420.0 1130,420.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1130.00,420.00 1121.13,424.62 1121.13,415.38" fill="#526B7D"/>
+<rect x="44" y="503" width="274" height="120" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="513" width="4" height="100" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="545.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Additional holdings</text>
+<text x="62" y="571.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Statement CSV or</text>
+<text x="62" y="595.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">INDmoney US consent</text>
+<rect x="354" y="503" width="369" height="120" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="355" y="513" width="4" height="100" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="372" y="532.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Import and authorization</text>
+<text x="372" y="558.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">PortfolioCsv previews rows for approval.</text>
+<text x="372" y="582.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">IndmoneyOAuth checks callback state.</text>
+<text x="372" y="606.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">IndmoneyUsHoldings uses MCP.</text>
+<polyline points="319,563.0 352,563.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="352.00,563.00 343.13,567.62 343.13,558.38" fill="#526B7D"/>
+<rect x="759" y="503" width="337" height="120" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="513" width="4" height="100" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="545.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="777" y="571.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">portfolio_imports</text>
+<text x="777" y="595.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">portfolio_indmoney_consents</text>
+<polyline points="724,563.0 757,563.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,563.00 748.13,567.62 748.13,558.38" fill="#526B7D"/>
+<rect x="1132" y="503" width="324" height="120" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1133" y="513" width="4" height="100" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1150" y="532.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">US ticker discovery</text>
+<text x="1150" y="558.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">AlpacaStore reads tickers from</text>
+<text x="1150" y="582.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">confirmed imports and account</text>
+<text x="1150" y="606.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">scopes for market coverage.</text>
+<polyline points="1097,563.0 1130,563.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1130.00,563.00 1121.13,567.62 1121.13,558.38" fill="#526B7D"/>
+<rect x="44" y="641" width="274" height="125" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="651" width="4" height="105" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="673.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Journal entries</text>
+<text x="62" y="699.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Manual executions, CSV</text>
+<text x="62" y="723.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">positions, reviews and</text>
+<text x="62" y="747.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">strategy notes</text>
+<rect x="354" y="641" width="369" height="125" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="355" y="651" width="4" height="105" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="372" y="673.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">JournalController</text>
+<text x="372" y="699.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">ExecutionMatcher splits reversals.</text>
+<text x="372" y="723.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">JournalMath uses FIFO. JournalHistory</text>
+<text x="372" y="747.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">reads Upstox candles for charts.</text>
+<polyline points="319,703.5 352,703.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="352.00,703.50 343.13,708.12 343.13,698.88" fill="#526B7D"/>
+<rect x="759" y="641" width="337" height="125" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="651" width="4" height="105" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="673.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">JournalStore</text>
+<text x="777" y="699.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">journal_records</text>
+<text x="777" y="723.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Owner and account scope</text>
+<text x="777" y="747.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Optimistic version checks</text>
+<polyline points="724,703.5 757,703.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,703.50 748.13,708.12 748.13,698.88" fill="#526B7D"/>
+<rect x="1132" y="641" width="324" height="125" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1133" y="651" width="4" height="105" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1150" y="673.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Journal views</text>
+<text x="1150" y="699.0" style="font: 400 15.57px Consolas,monospace;fill:#385366">/journal/daily and /journal/trades</text>
+<text x="1150" y="723.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">/journal/analytics</text>
+<text x="1150" y="747.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Stale writes return HTTP 409.</text>
+<polyline points="1097,703.5 1130,703.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1130.00,703.50 1121.13,708.12 1121.13,698.88" fill="#526B7D"/>
+<rect x="44" y="789" width="451" height="151" rx="9" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="61" y="815" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">GROWW ACTIVITY   /   SEPARATE ARCHIVE</text>
+<text x="61" y="842" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">GrowwJournalController reads open positions</text>
+<text x="61" y="865" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">and saves fills to groww_executions on demand</text>
+<text x="61" y="888" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">and at 15:45 IST on weekdays. GrowwReview</text>
+<text x="61" y="911" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">uses this archive for daily review.</text>
+<rect x="514" y="789" width="462" height="151" rx="9" fill="#FDEFEF" stroke="none" stroke-width="1.3"/>
+<text x="531" y="815" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#A43C3A">ROUTING GAP   /   NODE PRODUCTION HOST</text>
+<text x="531" y="842" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Vite forwards both Groww journal paths. The Node</text>
+<text x="531" y="865" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">allowlist omits GET /journal/groww/positions</text>
+<text x="531" y="888" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">and POST /journal/groww/history. Requests via</text>
+<text x="531" y="911" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">that host reach its 404 branch.</text>
+<rect x="995" y="789" width="461" height="151" rx="9" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="1012" y="815" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#145DA3">IPO ACCESS   /   UPSTOX</text>
+<text x="1012" y="842" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">IpoController serves the public tracker under</text>
+<text x="1012" y="865" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">/api/v1/market/ipos. IpoApplicationsController</text>
+<text x="1012" y="888" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">checks the owner session for /ipo-accounts and</text>
+<text x="1012" y="911" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">/ipo-applications before returning private data.</text>
+<polyline points="44,963 1456,963" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="993" style="font: 600 15.77px Segoe UI,Arial,sans-serif;fill:#526B7D">SOURCE   /   portfolio/   /   journal/   /   upstox/JournalHistory.java   /   alpaca/AlpacaStore.java   /   docs/portfolio.md and trade-journal.md   /   order-flow/server/index.mjs</text>
+<text x="1364.6" y="993" style="font: 700 15.5px Segoe UI,Arial,sans-serif;fill:#526B7D">17 DEC 2026</text>
+</svg>

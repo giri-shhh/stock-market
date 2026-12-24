@@ -1,0 +1,110 @@
+.mp-commodities { display: grid;}
+.mp-commodity-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mp-commodity-heading h1 { margin: 0; font-size: 25px; font-weight: 720; letter-spacing: -.6px; }
+.mp-commodity-heading > span {
+  padding: 6px 10px;
+  border-radius: var(--mp-control-radius);
+  background: var(--mp-surface);
+  color: var(--mp-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.mp-commodity-cards, .mp-commodity-main { display: grid; gap: var(--mp-gap); }
+.mp-commodity-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mp-commodity-main.mp-nifty-analysis {
+  --mp-nifty-base-plot-height: clamp(250px, 36vh, 420px);
+  --mp-nifty-extra-height: 0px;
+  column-gap: var(--mp-gap);
+  grid-template-columns: minmax(0, 2.7fr) minmax(250px, 1fr);
+}
+.mp-commodity-card { position: relative; }
+.mp-commodity-card .mp-panel-head { padding-block: 8px 3px; }
+.mp-commodity-card .mp-panel-accessory { position: relative; z-index: 1; }
+.mp-commodity-card-values {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  padding: 3px 13px 11px;
+  font-size: 13px;
+}
+.mp-commodity-card-values strong { font-size: clamp(17px, 1.6cqw, 23px); line-height: 1.25; }
+.mp-commodity-card-select { position: absolute; inset: 0; border: 0; border-radius: inherit; background: transparent; }
+.mp-commodity-card:has(.mp-commodity-card-select:hover) { background: var(--mp-hover); }
+.mp-commodity-card:has(.mp-commodity-card-select[aria-pressed="true"]) { background: color-mix(in srgb, var(--mp-green) 13%, var(--mp-surface)); }
+.mp-commodity-icon { display: inline-grid; place-items: center; inline-size: 29px; block-size: 25px; flex: none; }
+.mp-commodity-icon[data-product="gold"] { color: #eab321; }
+.mp-commodity-icon[data-product="silver"] { color: #aebdcc; }
+.mp-commodity-icon[data-product="copper"] { color: #cc8258; }
+.mp-commodity-icon[data-product="zinc"] { color: #91b0c0; }
+.mp-commodity-icon[data-product="aluminium"] { color: #aab7c1; }
+.mp-commodity-icon[data-product="natural-gas"] { color: #219de5; }
+.mp-commodity-ingots { position: relative; inline-size: 100%; block-size: 21px; }
+.mp-commodity-ingots i {
+  position: absolute;
+  inline-size: 53%;
+  block-size: 52%;
+  background: linear-gradient(150deg, color-mix(in srgb, currentColor 59%, white), currentColor 68%);
+  clip-path: polygon(20% 5%, 81% 5%, 100% 98%, 0 98%);
+  border-radius: 3px;
+}
+.mp-commodity-ingots i:first-child { inset-block-start: 0; inset-inline-start: 24%; }
+.mp-commodity-ingots i:nth-child(2) { inset-block-end: 0; inset-inline-start: -3%; }
+.mp-commodity-ingots i:last-child { inset-block-end: 0; inset-inline-end: -3%; }
+.mp-commodity-watchlist .mp-panel-icon:empty { display: none; }
+.mp-commodity-chart-empty { min-height: var(--mp-nifty-compact-panel-height); }
+.mp-commodity-chart-empty .mp-panel-feedback { min-height: 15rem; }
+.mp-commodity-scroll { overflow: auto; }
+.mp-commodity-futures .mp-commodity-table { min-inline-size: 670px; }
+.mp-commodity-table { width: 100%; border-collapse: collapse; font-size: 13px; white-space: nowrap; }
+.mp-commodity-table :is(th, td) { padding: 7px 12px; text-align: right; }
+.mp-commodity-table thead th { color: var(--mp-muted); font-size: 12px; font-weight: 600; }
+.mp-commodity-table th:first-child { text-align: left; }
+.mp-commodity-table tbody tr:has(button) { cursor: pointer; }
+.mp-commodity-table tbody tr:has(button):hover { background: var(--mp-hover); }
+.mp-commodity-table tbody tr[data-selected="true"] { background: color-mix(in srgb, var(--mp-green) 13%, var(--mp-surface)); }
+.mp-commodity-table .mp-change { width: auto; }
+.mp-commodity-table .mp-spark { display: inline-block; width: clamp(65px, 9cqw, 135px); height: 26px; vertical-align: middle; }
+.mp-commodity-futures :is(th, td):last-child { width: clamp(92px, 12cqw, 155px); }
+.mp-commodity-contract {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--mp-control-radius);
+  background: transparent;
+  text-align: left;
+  font-weight: 650;
+}
+.mp-commodity-contract .mp-commodity-icon { inline-size: 23px; }
+.mp-commodity-contract .mp-commodity-ingots { block-size: 17px; }
+.mp-commodity-pagination { display: flex; align-items: center; gap: 7px; color: var(--mp-muted); font-size: 11px; }
+.mp-commodity-pagination button {
+  padding: 0 6px;
+  border-radius: var(--mp-control-radius);
+  background: var(--mp-control);
+  font-size: 16px;
+}
+.mp-commodity-pagination button:disabled { opacity: .5; }
+.mp-commodity-main .mp-chart-instrument { max-inline-size: 190px; }
+.mp-commodity-main .mp-chart-summary .mp-commodity-expiry { color: var(--mp-muted); white-space: nowrap; }
+
+@container mp-dashboard (max-width: 900px) {
+  .mp-commodity-main.mp-nifty-analysis { grid-template-columns: minmax(0, 1fr); }
+}
+@container mp-dashboard (max-width: 710px) {
+  .mp-commodity-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container mp-dashboard (max-width: 596px) {
+  .mp-commodity-main.mp-nifty-analysis { --mp-nifty-base-plot-height: 240px; --mp-nifty-extra-height: 22px; }
+  .mp-commodity-main .mp-nifty {
+    --mp-nifty-fixed-rows: var(--mp-nifty-header-height) 59px var(--mp-nifty-context-height) 23px;
+  }
+  .mp-commodity-main .mp-nifty-controls > select { flex: none; max-inline-size: 105px; }
+  .mp-commodity-main .mp-indicator-picker > button > span:first-of-type { display: none; }
+  .mp-commodity-card .mp-panel-head { gap: 7px; padding-inline: 8px; }
+  .mp-commodity-card-values { padding-inline: 8px; }
+  .mp-commodity-card h2 { font-size: 14px; }
+}

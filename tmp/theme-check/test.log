@@ -1,0 +1,23 @@
+
+> order-flow@1.0.0 test
+> vitest run --maxWorkers=4
+
+
+ RUN  v4.1.12 C:/Root/Projects/stock-market/order-flow
+
+ ❯ src/features/market-pulse/NewsPage.test.tsx (4 tests | 4 failed) 431ms
+   × shows ten distinct stories, keeps grouped stories out of headlines and preserves a broken image frame 253ms
+   × combines URL filters across the editorial and headline sections and restores them through history 107ms
+   × remembers bookmarks and a user-edited watchlist across visits 47ms
+   × keeps quotes and upcoming events usable when the news request fails 22ms
+ ❯ src/features/market-pulse/TradingViewChartPage.test.tsx (3 tests | 1 failed) 1583ms
+     × uses supported spot intervals and delivers volume updates to the same chart 1026ms
+ ❯ src/features/market-pulse/MarketPulseRoutes.test.tsx (38 tests | 2 failed) 9610ms
+   × keeps the selected trade when opening an old journal bookmark 168ms
+   × keeps one sidebar while navigating news, calendar, screener, and stock details 120ms
+
+ Test Files  3 failed | 66 passed (69)
+      Tests  7 failed | 463 passed (470)
+   Start at  12:56:40
+   Duration  63.84s (transform 5.86s, setup 8.93s, import 126.53s, tests 43.31s, environment 64.39s)
+

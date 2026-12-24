@@ -1,0 +1,33 @@
+
+> order-flow@1.0.0 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 5392 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                       0.85 kB │ gzip:   0.44 kB
+dist/order-flow.html                                  1.01 kB │ gzip:   0.52 kB
+dist/assets/indicatorWorker-Bk8EAebW.js               7.34 kB
+dist/assets/chartist-serif-italic-DpZb0Afq.woff2     22.15 kB
+dist/assets/chartist-sans-28W1Ve-e.woff2             24.89 kB
+dist/assets/inter-symbols-var-DW7Ozl_e.woff2         31.58 kB
+dist/assets/chartist-sans-flex-BaAUs3ah.woff2       112.32 kB
+dist/assets/market-wars-arena-D7GOdWEz.jpg          212.57 kB
+dist/assets/IndicesPage-CK25d0gE.css                  8.26 kB │ gzip:   2.19 kB
+dist/assets/useMediaQuery-D1iWE5a1.css               11.83 kB │ gzip:   2.99 kB
+dist/assets/MarketWarsPage-C7q2ya0b.css              13.24 kB │ gzip:   4.02 kB
+dist/assets/CalendarPage-B4JwHrpY.css                28.55 kB │ gzip:   6.57 kB
+dist/assets/markews-CNoLVs1I.css                    208.32 kB │ gzip:  40.62 kB
+dist/assets/orderFlow-ChRXMcRd.css                  877.33 kB │ gzip:  94.27 kB
+dist/assets/TradingViewChartPage-DL5yUA0U.js          2.16 kB │ gzip:   1.14 kB
+dist/assets/CalendarBlank.es-CzykS3rV.js              2.21 kB │ gzip:   0.69 kB
+dist/assets/Secondary-BLW7CAQj.js                     8.66 kB │ gzip:   3.55 kB
+dist/assets/MarketWarsPage-DgN4XHlm.js               32.73 kB │ gzip:  11.48 kB
+dist/assets/IndicesPage-BzD0mElZ.js                 147.77 kB │ gzip:  53.10 kB
+dist/assets/orderFlow-DlUnM-1L.js                   279.53 kB │ gzip:  88.66 kB
+dist/assets/CalendarPage-KQ_3SA5v.js                320.35 kB │ gzip:  90.77 kB
+dist/assets/useMediaQuery-B_n8Y5xf.js               384.36 kB │ gzip: 117.52 kB
+dist/assets/markews-GlCzu2Di.js                   1,008.04 kB │ gzip: 321.78 kB
+✓ built in 6.73s

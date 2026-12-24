@@ -1,0 +1,40 @@
+<configuration>
+  <springProperty name="app" source="spring.application.name" defaultValue="data-ingestion"/>
+  <springProperty name="env" source="market.environment" defaultValue="local"/>
+  <springProperty name="dir" source="market.log.dir" defaultValue="logs"/>
+  <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+    <file>${dir}/market.json</file>
+    <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+      <fileNamePattern>${dir}/archive/market.%d{yyyy-MM-dd}.%i.json.gz</fileNamePattern>
+      <maxFileSize>${MARKET_LOG_SIZE:-50MB}</maxFileSize>
+      <maxHistory>${MARKET_LOG_DAYS:-7}</maxHistory>
+      <totalSizeCap>${MARKET_LOG_CAP:-1GB}</totalSizeCap>
+    </rollingPolicy>
+    <encoder class="com.markews.data_ingestion.observability.MarketLogEncoder">
+      <application>${app}</application>
+      <environment>${env}</environment>
+      <perMinute>${MARKET_LOG_PER_MINUTE:-12}</perMinute>
+    </encoder>
+  </appender>
+  <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder class="com.markews.data_ingestion.observability.MarketLogEncoder">
+      <application>${app}</application>
+      <environment>${env}</environment>
+      <perMinute>${MARKET_LOG_PER_MINUTE:-12}</perMinute>
+    </encoder>
+  </appender>
+  <appender name="ASYNC_FILE" class="ch.qos.logback.classic.AsyncAppender">
+    <queueSize>2048</queueSize>
+    <neverBlock>true</neverBlock>
+    <appender-ref ref="FILE"/>
+  </appender>
+  <appender name="ASYNC_CONSOLE" class="ch.qos.logback.classic.AsyncAppender">
+    <queueSize>2048</queueSize>
+    <neverBlock>true</neverBlock>
+    <appender-ref ref="CONSOLE"/>
+  </appender>
+  <root level="INFO">
+    <appender-ref ref="ASYNC_FILE"/>
+    <appender-ref ref="ASYNC_CONSOLE"/>
+  </root>
+</configuration>

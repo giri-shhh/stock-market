@@ -1,0 +1,15 @@
+eventKey,source,title,category,referencePeriod,eventDate,timeIST,status,sourceUrl
+iip-2026-10,MOSPI,India Industrial Production,IIP,October 2026,2026-11-30,,CONFIRMED,https://mospi.gov.in/uploads/latestReleases/latest_release_1793182514284_e9b71fc1-c565-480f-81c2-91618ea42c2f_IIP_Press_Release_September_2026.pdf
+gdp-fy2026-27-q2,MOSPI,India GDP (Q2 estimate),GDP,Q2 FY 2026-27,2026-11-30,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+mpc-2026-12,RBI,RBI MPC decision,MPC,December 2026,2026-12-04,,TENTATIVE,https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422
+cpi-2026-11,MOSPI,India Consumer Price Index,CPI,November 2026,2026-12-14,,CONFIRMED,https://mospi.gov.in/uploads/release_calendar/1794480152014_Press_Release_of_CPI_for_October_2026_.pdf
+iip-2026-11,MOSPI,India Industrial Production,IIP,November 2026,2026-12-28,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+gdp-fy2026-27-first-advance,MOSPI,India GDP (first advance estimate),GDP,FY 2026-27,2027-01-07,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+cpi-2026-12,MOSPI,India Consumer Price Index,CPI,December 2026,2027-01-12,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+iip-2026-12,MOSPI,India Industrial Production,IIP,December 2026,2027-01-28,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+mpc-2027-02,RBI,RBI MPC decision,MPC,February 2027,2027-02-05,,TENTATIVE,https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422
+cpi-2027-01,MOSPI,India Consumer Price Index,CPI,January 2027,2027-02-12,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+gdp-fy2026-27-q3,MOSPI,India GDP (Q3 and second advance estimates),GDP,Q3 FY 2026-27,2027-02-26,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+iip-2027-01,MOSPI,India Industrial Production,IIP,January 2027,2027-03-01,,TENTATIVE,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+cpi-2027-02,MOSPI,India Consumer Price Index,CPI,February 2027,2027-03-12,,CONFIRMED,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+iip-2027-02,MOSPI,India Industrial Production,IIP,February 2027,2027-03-29,,TENTATIVE,https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf

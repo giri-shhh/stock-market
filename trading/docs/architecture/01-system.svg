@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" role="img" aria-labelledby="title desc">
+<title id="title">Trading backend architecture</title>
+<desc id="desc">One Spring Boot process serves Market Pulse, consumes external feeds and stores shared history in MongoDB.</desc>
+<rect x="0" y="0" width="1500" height="1020" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<rect x="44" y="30" width="4" height="12" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="51" y="24" width="4" height="18" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="58" y="19" width="4" height="23" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="77" y="40" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">MARKEWS   /   TRADING</text>
+<text x="1174.41" y="40" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#526B7D">SYSTEM CONTEXT     /     01    OF    06</text>
+<text x="42" y="92" style="font: 700 41px Segoe UI,Arial,sans-serif;fill:#112D43">Trading backend architecture</text>
+<text x="44" y="127" style="font: 400 20px Segoe UI,Arial,sans-serif;fill:#385366">One Spring Boot process serves Market Pulse, consumes external feeds and stores shared history in MongoDB.</text>
+<polyline points="44,150 1456,150" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="184" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">CLIENTS &amp; ROUTING</text>
+<text x="1126" y="184" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">EXTERNAL SYSTEMS</text>
+<rect x="407" y="169" width="674" height="612" rx="14" fill="#F6F9FB" stroke="#91B1C5" stroke-width="1.7"/>
+<rect x="407" y="169" width="674" height="92" rx="13" fill="#112D43" stroke="none" stroke-width="1.3"/>
+<text x="429" y="205" style="font: 600 26px Segoe UI,Arial,sans-serif;fill:#FFFFFF">DataIngestionApplication</text>
+<text x="804.14" y="204" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#ACDDD8">JAVA 21    /    SPRING BOOT 4.1.2</text>
+<text x="429" y="237" style="font: 400 18px Segoe UI,Arial,sans-serif;fill:#FFFFFF">Embedded Tomcat   /   Spring MVC   /   8080   /   HTTP/1.1 and h2c</text>
+<rect x="44" y="203" width="318" height="97" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="213" width="4" height="77" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="62" y="233.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Market Pulse</text>
+<text x="62" y="259.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">React dashboard and charts</text>
+<text x="62" y="283.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">JSON requests and SSE</text>
+<polyline points="203,301 203,338" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="203.00,338.00 198.38,329.13 207.62,329.13" fill="#145DA3"/>
+<polygon points="203.00,301.00 207.62,309.87 198.38,309.87" fill="#145DA3"/>
+<rect x="44" y="340" width="318" height="126" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="350" width="4" height="106" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="62" y="372.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Vite or Node host</text>
+<text x="62" y="398.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Dev and preview use Vite.</text>
+<text x="62" y="422.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Node serves the built client.</text>
+<text x="62" y="446.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">TRADING_API_TARGET</text>
+<polyline points="363,402 428,402" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="428.00,402.00 419.13,406.62 419.13,397.38" fill="#145DA3"/>
+<polygon points="363.00,402.00 371.87,397.38 371.87,406.62" fill="#145DA3"/>
+<rect x="44" y="503" width="318" height="108" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="513" width="4" height="88" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="62" y="539.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Direct HTTP clients</text>
+<text x="62" y="565.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Trading API callers and</text>
+<text x="62" y="589.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Meta webhook callbacks</text>
+<polyline points="363,557 428,557" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="428.00,557.00 419.13,561.62 419.13,552.38" fill="#145DA3"/>
+<polygon points="363.00,557.00 371.87,552.38 371.87,561.62" fill="#145DA3"/>
+<rect x="44" y="642" width="318" height="139" rx="9" fill="#F2F6F8" stroke="none" stroke-width="1.3"/>
+<text x="61" y="668" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">OUTSIDE TRADING</text>
+<text x="61" y="695" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">The Order Flow board uses</text>
+<text x="61" y="718" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Node on port 8787 for its own</text>
+<text x="61" y="741" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">options and futures data.</text>
+<text x="61" y="764" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">The browser calls CoinGecko directly.</text>
+<rect x="430" y="282" width="174" height="369" rx="8" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="446" y="315" style="font: 700 20px Segoe UI,Arial,sans-serif;fill:#145DA3">HTTP boundary</text>
+<text x="446" y="351" style="font: 600 17.5px Segoe UI,Arial,sans-serif;fill:#385366">31 controllers</text>
+<text x="446" y="378" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">REST and SSE</text>
+<text x="446" y="405" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366"></text>
+<text x="446" y="432" style="font: 600 17.5px Segoe UI,Arial,sans-serif;fill:#385366">PortfolioAccess</text>
+<text x="446" y="459" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">checks owner</text>
+<text x="446" y="486" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">sessions.</text>
+<text x="446" y="513" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366"></text>
+<text x="446" y="540" style="font: 600 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Webhook code</text>
+<text x="446" y="567" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">checks Meta</text>
+<text x="446" y="594" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">signatures.</text>
+<polyline points="605,324 641,324" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="641.00,324.00 632.13,328.62 632.13,319.38" fill="#145DA3"/>
+<polygon points="605.00,324.00 613.87,319.38 613.87,328.62" fill="#145DA3"/>
+<rect x="643" y="282" width="416" height="84" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="644" y="292" width="4" height="64" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="661" y="318.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Spot markets</text>
+<text x="661" y="344.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">CoinDCX cache, queue and recovery</text>
+<polyline points="1060,324 1124,324" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1124.00,324.00 1115.13,328.62 1115.13,319.38" fill="#9A5216"/>
+<polygon points="1060.00,324.00 1068.87,319.38 1068.87,328.62" fill="#9A5216"/>
+<rect x="1126" y="281" width="330" height="86" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1127" y="291" width="4" height="66" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="1144" y="318.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">CoinDCX</text>
+<text x="1144" y="344.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Socket.IO and REST</text>
+<polyline points="605,419 641,419" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="641.00,419.00 632.13,423.62 632.13,414.38" fill="#145DA3"/>
+<polygon points="605.00,419.00 613.87,414.38 613.87,423.62" fill="#145DA3"/>
+<rect x="643" y="377" width="416" height="84" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="644" y="387" width="4" height="64" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="661" y="413.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Streaming markets</text>
+<text x="661" y="439.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">US stocks, derivatives and Market Wars</text>
+<polyline points="1060,419 1124,419" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1124.00,419.00 1115.13,423.62 1115.13,414.38" fill="#9A5216"/>
+<polygon points="1060.00,419.00 1068.87,414.38 1068.87,423.62" fill="#9A5216"/>
+<rect x="1126" y="376" width="330" height="86" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1127" y="386" width="4" height="66" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="1144" y="413.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Upstox, Alpaca, Delta India</text>
+<text x="1144" y="439.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">WebSocket and HTTP</text>
+<polyline points="605,514 641,514" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="641.00,514.00 632.13,518.62 632.13,509.38" fill="#145DA3"/>
+<polygon points="605.00,514.00 613.87,509.38 613.87,518.62" fill="#145DA3"/>
+<rect x="643" y="472" width="416" height="84" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="644" y="482" width="4" height="64" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="661" y="508.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Scheduled data</text>
+<text x="661" y="534.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">News, events, NAV, FX and daily series</text>
+<polyline points="1060,514 1124,514" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1124.00,514.00 1115.13,518.62 1115.13,509.38" fill="#9A5216"/>
+<polygon points="1060.00,514.00 1068.87,509.38 1068.87,518.62" fill="#9A5216"/>
+<rect x="1126" y="471" width="330" height="86" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1127" y="481" width="4" height="66" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="1144" y="496.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Reference feeds</text>
+<text x="1144" y="522.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Twelve Data, mfnav.in, BLS, Upstox</text>
+<text x="1144" y="546.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Marketaux, NewsData.io, FRED, EIA</text>
+<polyline points="605,609 641,609" stroke="#145DA3" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="641.00,609.00 632.13,613.62 632.13,604.38" fill="#145DA3"/>
+<polygon points="605.00,609.00 613.87,604.38 613.87,613.62" fill="#145DA3"/>
+<rect x="643" y="567" width="416" height="84" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="644" y="577" width="4" height="64" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="661" y="603.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Owner data and messaging</text>
+<text x="661" y="629.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Portfolio, journal, AI and WhatsApp</text>
+<polyline points="1060,609 1124,609" stroke="#9A5216" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1124.00,609.00 1115.13,613.62 1115.13,604.38" fill="#9A5216"/>
+<polygon points="1060.00,609.00 1068.87,604.38 1068.87,613.62" fill="#9A5216"/>
+<rect x="1126" y="566" width="330" height="86" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1127" y="576" width="4" height="66" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="1144" y="591.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Brokers, OpenAI and Meta</text>
+<text x="1144" y="617.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Groww, INDmoney, Upstox, CoinDCX</text>
+<text x="1144" y="641.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Model streaming and Graph API</text>
+<text x="1126" y="220" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#9A5216">Transport varies by provider.</text>
+<text x="1126" y="245" style="font: 400 16.3px Segoe UI,Arial,sans-serif;fill:#385366">Credentials and flags control live access.</text>
+<rect x="430" y="672" width="629" height="88" rx="8" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="447" y="705" style="font: 600 20px Segoe UI,Arial,sans-serif;fill:#006E69">Shared runtime</text>
+<text x="447" y="734" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#112D43">Virtual threads, scheduled jobs, bounded workers and local caches</text>
+<polyline points="744,783 744,829" stroke="#6249A0" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="744.00,829.00 739.38,820.13 748.62,820.13" fill="#6249A0"/>
+<polygon points="744.00,783.00 748.62,791.87 739.38,791.87" fill="#6249A0"/>
+<text x="762" y="812" style="font: 600 16px Segoe UI,Arial,sans-serif;fill:#6249A0">Spring Data</text>
+<rect x="407" y="831" width="674" height="108" rx="10" fill="#F2EEFC" stroke="none" stroke-width="1.3"/>
+<text x="429" y="864" style="font: 700 23px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="429" y="893" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#112D43">MongoTemplate and repositories   /   ReactiveMongoTemplate for Alpaca</text>
+<text x="429" y="918" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#385366">Market history, sync state, owner records, conversations and messages</text>
+<rect x="44" y="831" width="318" height="108" rx="9" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="61" y="857" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#145DA3">HTTP STREAMING</text>
+<text x="61" y="884" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Proxies must pass server-sent</text>
+<text x="61" y="907" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">events (SSE) without buffering.</text>
+<rect x="1126" y="678" width="330" height="103" rx="9" fill="#EBF1F5" stroke="none" stroke-width="1.3"/>
+<text x="1143" y="704" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#112D43">OPERATIONS</text>
+<text x="1143" y="731" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Actuator health and metrics</text>
+<text x="1143" y="754" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Micrometer and springdoc OpenAPI</text>
+<rect x="1126" y="831" width="330" height="108" rx="9" fill="#E4F6F2" stroke="none" stroke-width="1.3"/>
+<text x="1143" y="857" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">HOW TO READ THE MAP</text>
+<text x="1143" y="884" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Two-way arrows show exchange.</text>
+<text x="1143" y="907" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">The shaded boundary is one JVM.</text>
+<polyline points="44,963 1456,963" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="993" style="font: 600 15.8px Segoe UI,Arial,sans-serif;fill:#526B7D">SOURCE   /   PROJECT-REFERENCE.md   /   trading/build.gradle.kts   /   application.yaml   /   order-flow/vite.config.ts and server/index.mjs</text>
+<text x="1364.6" y="993" style="font: 700 15.5px Segoe UI,Arial,sans-serif;fill:#526B7D">17 DEC 2026</text>
+</svg>

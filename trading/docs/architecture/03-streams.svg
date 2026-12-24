@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" role="img" aria-labelledby="title desc">
+<title id="title">How market feeds reach the dashboard</title>
+<desc id="desc">Follow each row from the provider to the HTTP response. WebSocket connections end inside Trading. Browsers subscribe over SSE.</desc>
+<rect x="0" y="0" width="1500" height="1020" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<rect x="44" y="30" width="4" height="12" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="51" y="24" width="4" height="18" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="58" y="19" width="4" height="23" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="77" y="40" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">MARKEWS   /   TRADING</text>
+<text x="1196.38" y="40" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#526B7D">MARKET FEEDS     /     03    OF    06</text>
+<text x="42" y="92" style="font: 700 41px Segoe UI,Arial,sans-serif;fill:#112D43">How market feeds reach the dashboard</text>
+<text x="44" y="127" style="font: 400 20px Segoe UI,Arial,sans-serif;fill:#385366">Follow each row from the provider to the HTTP response. WebSocket connections end inside Trading. Browsers subscribe over SSE.</text>
+<polyline points="44,150 1456,150" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="188" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">UPSTREAM</text>
+<text x="320" y="188" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">ADAPTER OR PRODUCER</text>
+<text x="707" y="188" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">MARKET LOGIC AND STATE</text>
+<text x="1109" y="188" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">API   /   /api/v1/market</text>
+<rect x="44" y="210" width="241" height="126" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="220" width="4" height="106" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="255.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Upstox</text>
+<text x="62" y="281.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Feed V3 Protobuf</text>
+<text x="62" y="305.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and REST snapshots</text>
+<rect x="320" y="210" width="352" height="126" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="321" y="220" width="4" height="106" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="338" y="255.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">UpstoxSocket + UpstoxClient</text>
+<text x="338" y="281.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">UpstoxMarkets manages a shared</text>
+<text x="338" y="305.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">feed and REST refreshes.</text>
+<polyline points="286,273.0 318,273.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="318.00,273.00 309.13,277.62 309.13,268.38" fill="#526B7D"/>
+<rect x="707" y="210" width="367" height="126" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="708" y="220" width="4" height="106" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="725" y="255.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">Quotes and derivatives</text>
+<text x="725" y="281.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">UpstoxMarketState holds prices.</text>
+<text x="725" y="305.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Separate handlers track derivatives.</text>
+<polyline points="673,273.0 705,273.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="705.00,273.00 696.13,277.62 696.13,268.38" fill="#526B7D"/>
+<rect x="1109" y="210" width="347" height="126" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1110" y="220" width="4" height="106" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1127" y="255.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Indices, stocks, MCX and Brent</text>
+<text x="1127" y="281.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">/upstox and /upstox/stream</text>
+<text x="1127" y="305.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">/commodities/{id} and candles</text>
+<polyline points="1075,273.0 1107,273.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1107.00,273.00 1098.13,277.62 1098.13,268.38" fill="#526B7D"/>
+<polyline points="482,337 482,370" stroke="#006E69" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="482.00,370.00 477.38,361.13 486.62,361.13" fill="#006E69"/>
+<rect x="44" y="372" width="241" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="382" width="4" height="101" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="414.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Replay fixture</text>
+<text x="62" y="440.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Optional deterministic</text>
+<text x="62" y="464.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">86-second timeline</text>
+<rect x="320" y="372" width="352" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="321" y="382" width="4" height="101" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="338" y="414.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Market Wars</text>
+<text x="338" y="440.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">MarketWarsLive observes NIFTY 50.</text>
+<text x="338" y="464.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">MarketWarsReplay serves fixtures.</text>
+<polyline points="286,432.5 318,432.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="318.00,432.50 309.13,437.12 309.13,427.88" fill="#526B7D"/>
+<rect x="707" y="372" width="367" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="708" y="382" width="4" height="101" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="725" y="414.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MarketWarsEngine</text>
+<text x="725" y="440.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">One-second live buckets allow</text>
+<text x="725" y="464.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">250 ms for late ticks by default.</text>
+<polyline points="673,432.5 705,432.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="705.00,432.50 696.13,437.12 696.13,427.88" fill="#526B7D"/>
+<rect x="1109" y="372" width="347" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1110" y="382" width="4" height="101" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1127" y="414.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Ordered event channel</text>
+<text x="1127" y="440.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/market-wars/stream</text>
+<text x="1127" y="464.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">snapshot followed by battle events</text>
+<polyline points="1075,432.5 1107,432.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1107.00,432.50 1098.13,437.12 1098.13,427.88" fill="#526B7D"/>
+<rect x="44" y="513" width="241" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="523" width="4" height="101" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="555.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Alpaca</text>
+<text x="62" y="581.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">IEX by default</text>
+<text x="62" y="605.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">WebSocket and REST</text>
+<rect x="320" y="513" width="352" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="321" y="523" width="4" height="101" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="338" y="555.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">AlpacaSocket + AlpacaClient</text>
+<text x="338" y="581.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">AlpacaSubscriptions prioritizes</text>
+<text x="338" y="605.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">charts over background symbols.</text>
+<polyline points="286,573.5 318,573.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="318.00,573.50 309.13,578.12 309.13,568.88" fill="#526B7D"/>
+<rect x="707" y="513" width="367" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="708" y="523" width="4" height="101" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="725" y="555.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">AlpacaPrices + AlpacaHistory</text>
+<text x="725" y="581.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Sample live prices. Serve local bars</text>
+<text x="725" y="605.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and queue missing time windows.</text>
+<polyline points="673,573.5 705,573.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="705.00,573.50 696.13,578.12 696.13,568.88" fill="#526B7D"/>
+<rect x="1109" y="513" width="347" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1110" y="523" width="4" height="101" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1127" y="555.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">UsMarketController</text>
+<text x="1127" y="581.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/us/stream and /us/watchlist</text>
+<text x="1127" y="605.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/us/stocks/{symbol}/history</text>
+<polyline points="1075,573.5 1107,573.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1107.00,573.50 1098.13,578.12 1098.13,568.88" fill="#526B7D"/>
+<rect x="44" y="654" width="241" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="664" width="4" height="101" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="696.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Delta India</text>
+<text x="62" y="722.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Public WebSocket</text>
+<text x="62" y="746.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and REST endpoints</text>
+<rect x="320" y="654" width="352" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="321" y="664" width="4" height="101" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="338" y="696.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">DeltaClient + DeltaCatalog</text>
+<text x="338" y="722.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Resolve products by underlying,</text>
+<text x="338" y="746.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">expiry and contract.</text>
+<polyline points="286,714.5 318,714.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="318.00,714.50 309.13,719.12 309.13,709.88" fill="#526B7D"/>
+<rect x="707" y="654" width="367" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="708" y="664" width="4" height="101" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="725" y="696.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">DeltaStream</text>
+<text x="725" y="722.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Shared subscriptions, snapshots</text>
+<text x="725" y="746.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and live candle updates in memory</text>
+<polyline points="673,714.5 705,714.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="705.00,714.50 696.13,719.12 696.13,709.88" fill="#526B7D"/>
+<rect x="1109" y="654" width="347" height="121" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1110" y="664" width="4" height="101" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1127" y="696.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">DeltaController</text>
+<text x="1127" y="722.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/delta/{underlying}/catalog</text>
+<text x="1127" y="746.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Options and futures SSE routes</text>
+<polyline points="1075,714.5 1107,714.5" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1107.00,714.50 1098.13,719.12 1098.13,709.88" fill="#526B7D"/>
+<rect x="44" y="799" width="454" height="142" rx="9" fill="#F2EEFC" stroke="none" stroke-width="1.3"/>
+<text x="61" y="825" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#6249A0">UPSTOX   /   MONGODB</text>
+<text x="61" y="852" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">upstox_candle_sessions stores chart sessions.</text>
+<text x="61" y="875" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Brent uses provider-scoped quotes, candles and</text>
+<text x="61" y="898" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">coverage. Market Wars saves live checkpoints in</text>
+<text x="61" y="921" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">market_wars_sessions.</text>
+<rect x="517" y="799" width="466" height="142" rx="9" fill="#F2EEFC" stroke="none" stroke-width="1.3"/>
+<text x="534" y="825" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#6249A0">ALPACA   /   MONGODB</text>
+<text x="534" y="852" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">AlpacaStore uses ReactiveMongoTemplate for</text>
+<text x="534" y="875" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">us_stock_candles, us_stock_sync and the catalog.</text>
+<text x="534" y="898" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Leases coordinate history writes. One process</text>
+<text x="534" y="921" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">owns the stream for each Alpaca account.</text>
+<rect x="1002" y="799" width="454" height="142" rx="9" fill="#EAF3FE" stroke="none" stroke-width="1.3"/>
+<text x="1019" y="825" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#145DA3">SSE   /   CLIENT DELIVERY</text>
+<text x="1019" y="852" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">BitcoinMarketStreamService supports Upstox,</text>
+<text x="1019" y="875" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Market Wars, Delta and CoinDCX. Ordered channels</text>
+<text x="1019" y="898" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">disconnect slow subscribers at 16 pending events.</text>
+<text x="1019" y="921" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">Alpaca returns a sampled Flux through MVC.</text>
+<polyline points="44,963 1456,963" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="993" style="font: 600 15.8px Segoe UI,Arial,sans-serif;fill:#526B7D">SOURCE   /   upstox/UpstoxMarkets.java and MarketWarsLive.java   /   alpaca/   /   delta/   /   service/BitcoinMarketStreamService.java   /   docs/alpaca.md</text>
+<text x="1364.6" y="993" style="font: 700 15.5px Segoe UI,Arial,sans-serif;fill:#526B7D">17 DEC 2026</text>
+</svg>

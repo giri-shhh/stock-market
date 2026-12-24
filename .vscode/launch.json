@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-DataIngestionApplication<data-ingestion-trading>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.markews.data_ingestion.DataIngestionApplication",
+            "projectName": "data-ingestion-trading",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" role="img" aria-labelledby="title desc">
+<title id="title">News, calendars and reference data</title>
+<desc id="desc">Each row follows data from a scheduled or on-demand fetch to its read API. Times and limits are the checked-in defaults.</desc>
+<rect x="0" y="0" width="1500" height="1020" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.3"/>
+<rect x="44" y="30" width="4" height="12" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="51" y="24" width="4" height="18" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<rect x="58" y="19" width="4" height="23" rx="1" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="77" y="40" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#006E69">MARKEWS   /   TRADING</text>
+<text x="1157.45" y="40" style="font: 700 16px Segoe UI,Arial,sans-serif;fill:#526B7D">BACKGROUND JOBS     /     04    OF    06</text>
+<text x="42" y="92" style="font: 700 41px Segoe UI,Arial,sans-serif;fill:#112D43">News, calendars and reference data</text>
+<text x="44" y="127" style="font: 400 20px Segoe UI,Arial,sans-serif;fill:#385366">Each row follows data from a scheduled or on-demand fetch to its read API. Times and limits are the checked-in defaults.</text>
+<polyline points="44,150 1456,150" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="186" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">INPUT AND CADENCE</text>
+<text x="341" y="186" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">INGESTION</text>
+<text x="759" y="186" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">STATE</text>
+<text x="1128" y="186" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#526B7D">READ API</text>
+<rect x="44" y="204" width="264" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="214" width="4" height="96" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="231.5" style="font: 600 19.67px Segoe UI,Arial,sans-serif;fill:#9A5216">Marketaux + NewsData.io</text>
+<text x="62" y="257.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">5 min and 10 min polls</text>
+<text x="62" y="281.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">NewsData budget of 20</text>
+<text x="62" y="305.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">daily credits</text>
+<rect x="341" y="204" width="385" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="342" y="214" width="4" height="96" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="359" y="231.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">News schedulers and mappers</text>
+<text x="359" y="257.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">MarketNewsIngestionService and</text>
+<text x="359" y="281.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">NewsDataNewsService share</text>
+<text x="359" y="305.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">MarketNewsDeduplicationService.</text>
+<polyline points="309,262.0 339,262.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="339.00,262.00 330.13,266.62 330.13,257.38" fill="#526B7D"/>
+<rect x="759" y="204" width="336" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="214" width="4" height="96" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="231.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="777" y="257.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">market_news, newsdata_quota</text>
+<text x="777" y="281.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">newsdata_provider_state</text>
+<text x="777" y="305.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">market_news_ingestion_stats</text>
+<polyline points="727,262.0 757,262.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,262.00 748.13,266.62 748.13,257.38" fill="#526B7D"/>
+<rect x="1128" y="204" width="328" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1129" y="214" width="4" height="96" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1146" y="231.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">MarketNewsQueryService</text>
+<text x="1146" y="257.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/market-news/latest</text>
+<text x="1146" y="281.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Stored articles, search, provider</text>
+<text x="1146" y="305.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">summaries and statistics</text>
+<polyline points="1096,262.0 1126,262.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1126.00,262.00 1117.13,266.62 1117.13,257.38" fill="#526B7D"/>
+<rect x="44" y="334" width="264" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="344" width="4" height="96" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="361.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">BLS, Upstox and CSV</text>
+<text x="62" y="387.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">BLS at 06:00 IST</text>
+<text x="62" y="411.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Futures at 07:15 IST</text>
+<text x="62" y="435.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Reviewed CSV via Gradle</text>
+<rect x="341" y="334" width="385" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="342" y="344" width="4" height="96" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="359" y="361.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">Calendar imports</text>
+<text x="359" y="387.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">BlsCalendarSync, IndiaCalendarImport</text>
+<text x="359" y="411.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and UpstoxFuturesCalendarSync feed</text>
+<text x="359" y="435.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">MarketEventRepository.</text>
+<polyline points="309,392.0 339,392.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="339.00,392.00 330.13,396.62 330.13,387.38" fill="#526B7D"/>
+<rect x="759" y="334" width="336" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="344" width="4" height="96" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="374.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="777" y="400.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">market_events</text>
+<text x="777" y="424.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">market_event_sync</text>
+<polyline points="727,392.0 757,392.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,392.00 748.13,396.62 748.13,387.38" fill="#526B7D"/>
+<rect x="1128" y="334" width="328" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1129" y="344" width="4" height="96" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1146" y="361.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">MarketEventsController</text>
+<text x="1146" y="387.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/market-events</text>
+<text x="1146" y="411.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Upcoming releases and /range</text>
+<text x="1146" y="435.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">for calendar views</text>
+<polyline points="1096,392.0 1126,392.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1126.00,392.00 1117.13,396.62 1117.13,387.38" fill="#526B7D"/>
+<rect x="44" y="464" width="264" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="474" width="4" height="96" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="491.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">mfnav.in</text>
+<text x="62" y="517.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">5 s after startup, then</text>
+<text x="62" y="541.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">every 2 h after success</text>
+<text x="62" y="565.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">100 requests/min by default</text>
+<rect x="341" y="464" width="385" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="342" y="474" width="4" height="96" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="359" y="491.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">MutualFundSync + MfNavClient</text>
+<text x="359" y="517.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Revisit seven days, resume from the</text>
+<text x="359" y="541.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">checkpoint and fetch anniversary data.</text>
+<text x="359" y="565.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Details and NAV history load on demand.</text>
+<polyline points="309,522.0 339,522.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="339.00,522.00 330.13,526.62 330.13,517.38" fill="#526B7D"/>
+<rect x="759" y="464" width="336" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="474" width="4" height="96" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="491.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="777" y="517.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">mutual_fund_schemes</text>
+<text x="777" y="541.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">mutual_fund_nav</text>
+<text x="777" y="565.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">mutual_fund_sync</text>
+<polyline points="727,522.0 757,522.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,522.00 748.13,526.62 748.13,517.38" fill="#526B7D"/>
+<rect x="1128" y="464" width="328" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1129" y="474" width="4" height="96" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1146" y="491.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">MutualFundController</text>
+<text x="1146" y="517.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/v1/market/mutual-funds</text>
+<text x="1146" y="541.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Categories, scheme details,</text>
+<text x="1146" y="565.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">returns and risk</text>
+<polyline points="1096,522.0 1126,522.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1126.00,522.00 1117.13,526.62 1117.13,517.38" fill="#526B7D"/>
+<rect x="44" y="594" width="264" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="604" width="4" height="96" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="621.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">Twelve Data</text>
+<text x="62" y="647.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">60 s polling cycle</text>
+<text x="62" y="671.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">8 credits/min and</text>
+<text x="62" y="695.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">800 credits/day</text>
+<rect x="341" y="594" width="385" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="342" y="604" width="4" height="96" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="359" y="621.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">TwelveDataMarkets</text>
+<text x="359" y="647.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Budgeted quote refresh and history</text>
+<text x="359" y="671.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">requests via TwelveDataClient.</text>
+<text x="359" y="695.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Forex activity affects polling.</text>
+<polyline points="309,652.0 339,652.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="339.00,652.00 330.13,656.62 330.13,647.38" fill="#526B7D"/>
+<rect x="759" y="594" width="336" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="604" width="4" height="96" rx="2" fill="#112D43" stroke="none" stroke-width="1.3"/>
+<text x="777" y="634.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#112D43">Process memory</text>
+<text x="777" y="660.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Quotes, chart points, FX bars</text>
+<text x="777" y="684.0" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and credit counters</text>
+<polyline points="727,652.0 757,652.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,652.00 748.13,656.62 748.13,647.38" fill="#526B7D"/>
+<rect x="1128" y="594" width="328" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1129" y="604" width="4" height="96" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1146" y="621.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Watchlist and forex</text>
+<text x="1146" y="647.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/v1/market/watchlist</text>
+<text x="1146" y="671.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/v1/market/forex</text>
+<text x="1146" y="695.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">History and FX candle routes</text>
+<polyline points="1096,652.0 1126,652.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1126.00,652.00 1117.13,656.62 1117.13,647.38" fill="#526B7D"/>
+<rect x="44" y="724" width="264" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="45" y="734" width="4" height="96" rx="2" fill="#9A5216" stroke="none" stroke-width="1.3"/>
+<text x="62" y="751.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#9A5216">FRED + EIA</text>
+<text x="62" y="777.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Both syncs default to off.</text>
+<text x="62" y="801.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">FRED at 19:00 New York</text>
+<text x="62" y="825.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">EIA every 6 h</text>
+<rect x="341" y="724" width="385" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="342" y="734" width="4" height="96" rx="2" fill="#006E69" stroke="none" stroke-width="1.3"/>
+<text x="359" y="751.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#006E69">FredSync and EiaBrentSync</text>
+<text x="359" y="777.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Fetch daily Treasury observations</text>
+<text x="359" y="801.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">and the Brent spot reference series.</text>
+<text x="359" y="825.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">Overlapping windows pick up revisions.</text>
+<polyline points="309,782.0 339,782.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="339.00,782.00 330.13,786.62 330.13,777.38" fill="#526B7D"/>
+<rect x="759" y="724" width="336" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="760" y="734" width="4" height="96" rx="2" fill="#6249A0" stroke="none" stroke-width="1.3"/>
+<text x="777" y="764.0" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#6249A0">MongoDB</text>
+<text x="777" y="790.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">fred_daily_observations</text>
+<text x="777" y="814.0" style="font: 400 16.8px Consolas,monospace;fill:#385366">eia_spot_prices</text>
+<polyline points="727,782.0 757,782.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="757.00,782.00 748.13,786.62 748.13,777.38" fill="#526B7D"/>
+<rect x="1128" y="724" width="328" height="116" rx="10" fill="#FFFFFF" stroke="#C7D5DE" stroke-width="1.3"/>
+<rect x="1129" y="734" width="4" height="96" rx="2" fill="#145DA3" stroke="none" stroke-width="1.3"/>
+<text x="1146" y="751.5" style="font: 600 21px Segoe UI,Arial,sans-serif;fill:#145DA3">Stored daily series</text>
+<text x="1146" y="777.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/v1/market/treasury-yields</text>
+<text x="1146" y="801.5" style="font: 400 16.8px Consolas,monospace;fill:#385366">/api/v1/market/crude/brent</text>
+<text x="1146" y="825.5" style="font: 400 17.5px Segoe UI,Arial,sans-serif;fill:#385366">EIA also exposes /history</text>
+<polyline points="1096,782.0 1126,782.0" stroke="#526B7D" fill="none" stroke-linejoin="round" stroke-width="2.25" stroke-dasharray="none"/>
+<polygon points="1126.00,782.00 1117.13,786.62 1117.13,777.38" fill="#526B7D"/>
+<rect x="44" y="858" width="694" height="83" rx="9" fill="#EBF1F5" stroke="none" stroke-width="1.3"/>
+<text x="61" y="884" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#112D43">SCHEDULING</text>
+<text x="61" y="911" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">AppConfig enables Spring scheduling. Fixed-delay jobs share a scheduler thread.</text>
+<rect x="758" y="858" width="698" height="83" rx="9" fill="#FEF2E2" stroke="none" stroke-width="1.3"/>
+<text x="775" y="884" style="font: 700 15px Segoe UI,Arial,sans-serif;fill:#9A5216">TWO BRENT SOURCES</text>
+<text x="775" y="911" style="font: 400 17px Segoe UI,Arial,sans-serif;fill:#112D43">The dashboard uses Upstox for live Brent. EIA supplies a daily reference price.</text>
+<polyline points="44,963 1456,963" stroke="#C7D5DE" fill="none" stroke-linejoin="round" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="44" y="993" style="font: 600 15.8px Segoe UI,Arial,sans-serif;fill:#526B7D">SOURCE   /   application.yaml   /   marketnews/   /   marketevents/   /   upstox/UpstoxFuturesCalendarSync.java   /   mutualfunds/   /   twelvedata/   /   fred/   /   eia/</text>
+<text x="1364.6" y="993" style="font: 700 15.5px Segoe UI,Arial,sans-serif;fill:#526B7D">17 DEC 2026</text>
+</svg>

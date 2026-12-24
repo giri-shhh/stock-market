@@ -1,0 +1,49 @@
+logging.config: classpath:logback-market.xml
+spring.main.banner-mode: "off"
+spring.reactor.context-propagation: auto
+market.observability.enabled: ${MARKET_METRICS_ENABLED:true}
+market.observability.benchmarks: ${MARKET_BENCHMARKS:NIFTY50,BANKNIFTY,SENSEX}
+management:
+  server:
+    port: ${MARKET_MANAGEMENT_PORT:9091}
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      probes.enabled: true
+      show-details: never
+  prometheus.metrics.export.enabled: true
+  opentelemetry.enabled: ${MARKET_TRACING_ENABLED:true}
+  opentelemetry.resource-attributes:
+    "[service.name]": ${spring.application.name}
+    "[deployment.environment.name]": ${MARKET_ENVIRONMENT:local}
+  opentelemetry.tracing.export.otlp:
+    endpoint: ${MARKET_OTLP_ENDPOINT:http://127.0.0.1:4318/v1/traces}
+    timeout: 3s
+  tracing:
+    exemplars.include: sampled-traces
+    export.enabled: ${MARKET_TRACING_ENABLED:true}
+    enabled: ${MARKET_TRACING_ENABLED:true}
+    sampling.probability: ${MARKET_TRACE_SAMPLE:0.01}
+  metrics:
+    tags:
+      application: ${spring.application.name}
+      environment: ${MARKET_ENVIRONMENT:local}
+      service: ${MARKET_SERVICE:trading}
+      version: ${MARKET_VERSION:@projectVersion@}
+    mongodb:
+      command.enabled: true
+      connectionpool.enabled: true
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+        http.client.requests: true
+        market.provider.latency: true
+        market.tick.processing: true
+        market.database.operation: true
+        market.broadcast.duration: true
+      slo:
+        http.server.requests: 10ms,25ms,50ms,100ms,200ms,500ms,1s,2s,5s
+        http.client.requests: 50ms,100ms,250ms,500ms,1s,2s,5s,10s
