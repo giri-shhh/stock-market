@@ -1,3 +1,5 @@
+import {prefs,set as setPreference} from '../core/preferences';
+import {SimulatorNavigation} from './Hardware';
 import { Maximize, Minimize, Pause, Play, RotateCcw } from 'lucide-react';
 import { config } from '../config';
 import { displayDefaults, toggleFullscreen, useDeviceStore } from '../stores/deviceStore';
@@ -39,13 +41,14 @@ function LiveControls() {
         <button disabled={health.backend !== 'CONNECTED'} onClick={() => void live?.refresh()}>Refresh snapshot</button>
         <button disabled={health.backend !== 'CONNECTED'} onClick={() => void live?.history()}>Reload history</button>
       </div>
-      <button onClick={() => live?.clearCache()}>Clear cached market data</button>
+      <button onClick={() => {if(confirm("Clear cached market data?"))live?.clearCache()}}>Clear cached market data</button>
     </div>
   );
 }
 
 export function Controls() {
-  const { brightness, width, offline, fullscreen } = useDeviceStore();
+  const brightness=prefs(p=>p.brightness);
+  const { width, offline, fullscreen } = useDeviceStore();
   const paused = useMarketStore(s => s.paused);
   const mode = useMarketStore(s => s.mode);
   const closed = useMarketStore(s => s.closed);
@@ -63,7 +66,7 @@ export function Controls() {
         </label>
         <label>Brightness preview
           <input type="range" min="10" max="100" step="5" value={brightness}
-            onChange={e => useDeviceStore.setState({ brightness: Number(e.target.value) })} />
+            onChange={e => setPreference({ brightness: Number(e.target.value) })} />
           <output>{brightness}%</output>
         </label>
         <button onClick={toggleFullscreen}>
@@ -105,6 +108,7 @@ export function Controls() {
           useDeviceStore.setState(displayDefaults);
         }}>Reset settings</button>
       </fieldset>
+      <SimulatorNavigation/>
     </aside>
   );
 }

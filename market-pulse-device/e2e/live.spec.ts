@@ -189,6 +189,10 @@ test('five-minute outage, independent clock, cache restore and backend restart w
   await page.getByLabel('Data mode').selectOption('LIVE');
   await expect(page.locator('[data-freshness="CACHED"]')).toHaveCount(4);
   await expect(page.locator('.price').first()).toHaveText('25,842.30');
+  page.once('dialog',d=>d.dismiss());
+  await page.getByText('Clear cached market data').click();
+  await expect(page.locator('.price').first()).toHaveText('25,842.30');
+  page.once('dialog',d=>d.accept());
   await page.getByText('Clear cached market data').click();
   await expect(page.locator('.price').first()).toHaveText('—');
 });
@@ -253,4 +257,74 @@ test('heartbeat timeout, automatic retry, simulator isolation and repeated mode 
     await expect(page.locator('.feed-state')).toHaveText('LIVE');
   }
   expect(await page.evaluate(() => window.fixture.stats)).toMatchObject({ peak: 1, active: 1 });
+});
+
+test('a single device stream survives navigation, and private values expire',async({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('market-pulse-device.preferences',JSON.stringify({version:1,
+    rows:[{id:'CLASSIC'},{id:'PORTFOLIO',on:true}]})));
+  let requests=0;
+  await page.route('**/device/portfolio',route=>{
+    requests++;
+    return route.fulfill({json:{validForMs:4000,summary:{equity:'123456',dayPnl:'50',dayPercent:'0.4'},history:[],allocation:{slices:[]},
+      holdings:[{name:'Test holding',value:'500',investedValue:'400',unrealizedPnl:'100',dayPnl:'50'}]}});
+  });
+  await page.route('**/v1/market/**',route=>route.fulfill({status:503}));
+  await start(page);
+  await page.getByRole('button',{name:'Simulator controls'}).click();
+  await page.keyboard.press('ArrowRight');
+  await page.clock.runFor(500);
+  await expect(page.getByText('View portfolio')).toBeVisible();
+  expect(requests).toBe(0);
+  await page.getByText('View portfolio').click();
+  await expect(page.getByText('Test holding')).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('1,23,456');
+  await page.clock.runFor(4100);
+  await expect(page.getByText('Test holding')).toHaveCount(0);
+  expect(await page.evaluate(()=>JSON.stringify(localStorage))).not.toContain('Test holding');
+  for(let i=0;i<30;i++){
+    await page.keyboard.press('ArrowRight');await page.clock.runFor(350);
+    await expect(page.locator('main')).toHaveCount(1);
+  }
+  expect(await page.evaluate(()=>window.fixture.stats)).toMatchObject({peak:1,active:1,snapshots:1});
+});
+
+test('live adapter reads PCR, bars, contracts, spot pairs and deduplicated news',async({page})=>{
+  await page.route('**/api/v1/market/**',route=>{
+    const path=new URL(route.request().url()).pathname;
+    const candle={start:timestamp-60000,open:25841,close:25842,high:25843,low:25839,volume:100};
+    if(path.endsWith('/upstox'))return route.fulfill({json:{quotes:[{id:'bank-nifty',timestamp,value:55110,marketState:'OPEN',freshness:'LIVE'}]}});
+    if(path.endsWith('/chain'))return route.fulfill({json:{expiry:'2026-12-29',pcr:{ratio:1.27,status:'COMPLETE'}}});
+    if(path.endsWith('/summary'))return route.fulfill({json:{session:'2026-12-24',high:25990,low:25640}});
+    if(path.endsWith('/contracts'))return route.fulfill({json:[{instrumentKey:'MCX_FO|23',product:'natural-gas',frontMonth:true,unit:'INR/MMBtu',expiry:'2026-12-30'}]});
+    if(path.endsWith('/quotes'))return route.fulfill({json:{quotes:[{instrumentKey:'MCX_FO|23',value:354.45,expiry:'2026-12-30',marketState:'OPEN',timestamp}]}});
+    if(path.endsWith('/quote'))return route.fulfill({json:{quoteCurrency:'INR',connected:true,freshnessMs:90000,
+      quote:{priceTimestamp:new Date(timestamp),statisticsTimestamp:new Date(timestamp),lastPrice:500,change24h:3.47}}});
+    if(path.endsWith('/candles'))return route.fulfill({json:{candles:[candle]}});
+    return route.fulfill({status:503});
+  });
+  const article={title:'Headline fixture',source:'Wire',publishedAt:new Date(timestamp),impact:'HIGH'};
+  await page.route('**/api/market-news/**',route=>route.fulfill({json:{articles:[article,article]}}));
+  await start(page);
+  await page.getByRole('button',{name:'Simulator controls'}).click();
+  async function next(){
+    await page.keyboard.press('ArrowRight');
+    await page.clock.runFor(650);
+  }
+  await next();await next();
+  await expect(page.locator('.pcr').first()).toContainText('1.27');
+  await expect(page.locator('.pcr').first()).toContainText('2026-12-29');
+  await expect(page.locator('.small-market').first()).toContainText('55,110');
+  await page.locator('.feature').click();await page.clock.runFor(600);
+  await page.getByLabel('Chart mode').selectOption('Candlestick');
+  await page.getByRole('button',{name:'15m'}).click();
+  await expect(page.locator('.canvas')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await next();
+  await expect(page.locator('[data-instrument=natural-gas]')).toContainText('354.45');
+  await expect(page.locator('[data-instrument=crude-oil]')).toContainText('Unavailable');
+  await next();
+  await expect(page.locator('.feature')).toContainText('+3.47%');
+  await next();await next();
+  await expect(page.getByText('Headline fixture')).toHaveCount(1);
+  expect(await page.evaluate(()=>window.fixture.stats.peak)).toBe(1);
 });

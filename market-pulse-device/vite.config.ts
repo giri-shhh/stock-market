@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => ({
   server: {
     host: '127.0.0.1', port: 5196, strictPort: true,
     proxy: {
-      '/api/v1/device/': {
+      '^/api/(v1/(device|market)/|market-news/)': {
         target: loadEnv(mode, process.cwd(), 'TRADING_').TRADING_API_TARGET || 'http://127.0.0.1:8080',
         timeout: 45000,
       },

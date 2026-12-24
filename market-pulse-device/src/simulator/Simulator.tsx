@@ -1,6 +1,7 @@
+import {Hardware} from './Hardware';
 import { useEffect, useLayoutEffect, useRef } from 'react';
 import { SlidersHorizontal, X } from 'lucide-react';
-import { ClassicClockScreen } from '../ClassicClockScreen';
+import { ScreenManager } from '../core/ScreenManager';
 import { isShortcut, useDeviceStore } from '../stores/deviceStore';
 import { resetMarket, useMarketStore } from '../stores/marketStore';
 import { Controls } from './Controls';
@@ -15,10 +16,7 @@ function handleKey(event: KeyboardEvent) {
   const key = event.key.toLowerCase();
   if (event.repeat && !key.startsWith('arrow')) return;
   if (key === 's') toggleControls();
-  if (key === 'arrowup' || key === 'arrowdown') {
-    const delta = key === 'arrowup' ? 5 : -5;
-    useDeviceStore.setState(s => ({ brightness: Math.min(100, Math.max(10, s.brightness + delta)) }));
-  }
+
   if (useMarketStore.getState().mode !== 'MOCK') return;
   if (key === 'r') resetMarket();
   if (key === ' ') {
@@ -30,7 +28,7 @@ function handleKey(event: KeyboardEvent) {
 function Device() {
   const stage = useRef<HTMLDivElement>(null);
   const device = useRef<HTMLDivElement>(null);
-  const brightness = useDeviceStore(s => s.brightness);
+
   const width = useDeviceStore(s => s.width);
 
   useLayoutEffect(() => {
@@ -49,12 +47,10 @@ function Device() {
       <div className="device" ref={device} style={{ width: width * 2040 / 1920 }}>
         <div className="chassis" aria-hidden="true" />
         <div className="top-plate" aria-hidden="true" />
-        <div className="hardware" aria-hidden="true">
-          <i /><i /><div className="knob" />
-        </div>
+        <Hardware/>
         <div className="bezel" aria-hidden="true">MARKET PULSE</div>
         <div className="glass">
-          <div style={{ opacity: brightness / 100 }}><ClassicClockScreen /></div>
+          <ScreenManager />
         </div>
       </div>
     </div>

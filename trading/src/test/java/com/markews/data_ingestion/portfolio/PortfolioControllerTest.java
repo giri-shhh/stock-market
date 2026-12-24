@@ -35,6 +35,23 @@ class PortfolioControllerTest {
             """;
 
     @Test
+    void deviceRequiresActiveOwnerCookie() throws Exception {
+        var access = new PortfolioAccess(JSON, new MockEnvironment().withProperty("ALICE_PIN", ALICE_PIN)
+                .withProperty("BOB_PIN", BOB_PIN), OWNERS, false, "");
+        var portfolio = mock(PortfolioService.class);
+        var mvc = MockMvcBuilders.standaloneSetup(new DevicePortfolioController(access, portfolio)).build();
+        var cookie = new jakarta.servlet.http.Cookie("mp_device", access.unlock(ALICE_PIN).token());
+        mvc.perform(get("/api/v1/device/portfolio")).andExpect(status().isUnauthorized());
+        var owner = access.authenticate(cookie.getValue());
+        when(portfolio.dashboard(owner)).thenReturn(new PortfolioService.Dashboard(null, null, List.of(), List.of(), List.of()));
+        mvc.perform(get("/api/v1/device/portfolio").cookie(cookie)).andExpect(status().isOk())
+                .andExpect(header().string("Cache-Control", "no-store")).andExpect(jsonPath("$.validForMs").isNumber());
+        mvc.perform(post("/api/v1/device/lock").cookie(cookie)).andExpect(status().isNoContent());
+        mvc.perform(get("/api/v1/device/portfolio").cookie(cookie)).andExpect(status().isUnauthorized());
+        verify(portfolio).dashboard(owner);
+    }
+
+    @Test
     void localPortfolioPresetIncludesBothBrokerAccounts(@TempDir Path home) {
         try (var context = new GenericApplicationContext()) {
             var environment = context.getEnvironment();

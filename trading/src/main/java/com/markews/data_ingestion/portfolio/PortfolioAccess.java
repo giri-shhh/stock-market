@@ -184,6 +184,11 @@ public class PortfolioAccess {
         return fingerprint("market-pulse-owner:" + owner.id());
     }
 
+    synchronized long remainingMillis(String token) {
+        authenticate(token);
+        return java.time.Duration.between(clock.instant(), sessions.get(fingerprint(token)).expiresAt()).toMillis();
+    }
+
     synchronized void lock(String token) {
         if (token != null && SESSION_TOKEN.matcher(token).matches()) sessions.remove(fingerprint(token));
     }

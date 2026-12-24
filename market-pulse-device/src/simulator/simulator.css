@@ -54,7 +54,9 @@
   gap: 1.4cqw;
 }
 
-.hardware i, .knob {
+.hardware button {cursor:pointer;touch-action:none;position:relative}
+.hardware .physical::after {content:"";position:absolute;inset:-55% 0;}
+.hardware .physical, .knob {
   width: 4.2cqw;
   height: 1.2cqw;
   margin-bottom: .75cqw;

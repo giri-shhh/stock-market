@@ -17,7 +17,7 @@ export function toggleFullscreen() {
 
 interface DeviceState {
   mode: 'DEVICE' | 'SIMULATOR';
-  screen: 'classic';
+
   brightness: number;
   width: number;
   fullscreen: boolean;
@@ -28,7 +28,7 @@ interface DeviceState {
 export const useDeviceStore = create<DeviceState>(() => ({
   mode: config.deviceMode === 'SIMULATOR' && /^\/simulator\/?$/.test(location.pathname)
     ? 'SIMULATOR' : 'DEVICE',
-  screen: 'classic',
+
   ...displayDefaults,
   fullscreen: Boolean(document.fullscreenElement),
   offline: false,

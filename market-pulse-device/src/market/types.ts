@@ -17,6 +17,8 @@ export interface MarketInstrument {
   exchange: string;
   currency: string;
   unit?: string;
+  high?: number;
+  low?: number;
   decimalPlaces: number;
   currentPrice: number | null;
   previousClose: number | null;

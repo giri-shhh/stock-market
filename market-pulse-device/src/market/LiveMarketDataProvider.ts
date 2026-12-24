@@ -98,6 +98,8 @@ export class LiveMarketDataProvider implements MarketDataProvider {
     this.request?.abort();
     this.request = undefined;
     this.historyRequest = undefined;
+    this.historyController?.abort();
+    window.clearTimeout(this.selectionTimer);
   }
 
   private network = () => {
@@ -209,7 +211,7 @@ export class LiveMarketDataProvider implements MarketDataProvider {
         }
       }
       const same = before && sameSession(quote, before);
-      if (!same && quote.currentPrice !== null) reload = true;
+      if (!same && quote.currentPrice !== null) {this.loaded.delete(symbol);if(this.selected.includes(symbol))reload = true;}
       if (quote.dataStatus === 'FRESH' && (this.health.provider !== 'CONNECTED'
         || quote.lastUpdated + quote.staleAfterMs! <= Date.now() + this.offset)) quote.dataStatus = 'STALE';
       if (same && before.lastUpdated === quote.lastUpdated && before.currentPrice === quote.currentPrice
@@ -238,8 +240,26 @@ export class LiveMarketDataProvider implements MarketDataProvider {
     this.listeners.forEach(listener => listener(next));
   }
 
+  // SSE retains the four shared quotes. History work follows only visible rows.
+  private selected:string[]=[...order];
+  private historyController?:AbortController;
+  private selectionTimer?:number;
+  private loaded=new Set<string>();
+
+  select(ids:string[]){
+    const next=order.filter(symbol=>ids.includes(placeholder(symbol).id));
+    if(next.join()===this.selected.join())return;
+    this.selected=next;
+    window.clearTimeout(this.selectionTimer);
+    this.historyController?.abort();
+    this.historyRequest=undefined;
+    this.selectionTimer=window.setTimeout(()=>{
+      if(this.epoch&&this.pendingSymbols().length)void this.history(true);
+    },160);
+  }
+
   private pendingSymbols() {
-    return [...this.rows.values()].filter(e => e.quote.currentPrice !== null && e.points.length < 2)
+    return [...this.rows.values()].filter(e => this.selected.includes(e.quote.symbol) && e.quote.currentPrice !== null && (e.points.length < 2||!this.loaded.has(e.quote.symbol)))
       .map(e => e.quote.symbol);
   }
 
@@ -252,16 +272,20 @@ export class LiveMarketDataProvider implements MarketDataProvider {
       this.untilHistory = this.fullHistoryAt;
       return;
     }
-    this.historyRequest = signal;
+    if (!this.selected.length) {this.untilHistory=now+30000;return}
+    this.historyController=new AbortController();
+    const work=AbortSignal.any([signal,this.historyController.signal]);
+    this.historyRequest = work;
     this.untilHistory = now + 30000;
     if (!pending) this.fullHistoryAt = 0;
     try {
-      const history = await api.history(signal, pending);
-      if (signal.aborted || history.epoch !== this.epoch || !Array.isArray(history.instruments)) return;
+      const history = await api.history(work, pending??(this.selected.length===order.length?undefined:this.selected));
+      if (work.aborted || history.epoch !== this.epoch || !Array.isArray(history.instruments)) return;
       for (const series of history.instruments.slice(0, 4)) {
         const entry = this.rows.get(series?.symbol);
         if (!entry || !sameSession(entry.quote, series) || !Array.isArray(series.points) || !series.points.length) continue;
         this.put(entry.quote, entry.points, series.points.slice(0, 150));
+        this.loaded.add(entry.quote.symbol);
       }
       if (this.untilHistory) {
         if (!pending) this.fullHistoryAt = Date.now() + 300000;
@@ -270,7 +294,7 @@ export class LiveMarketDataProvider implements MarketDataProvider {
     } catch (error) {
       if (error instanceof SessionRequired) this.fail(signal, error);
     } finally {
-      if (this.historyRequest === signal) this.historyRequest = undefined;
+      if (this.historyRequest === work) this.historyRequest = undefined;
     }
   }
 
