@@ -1,0 +1,101 @@
+:where(.dropdown) {
+  padding: 5px 9px;
+  border-radius: var(--mp-control-radius, 6px);
+  background: light-dark(#f1f4f7, var(--mp-control, ButtonFace));
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
+.dropdown:disabled { cursor: not-allowed; opacity: .6; }
+.dropdown:focus-visible {
+  outline: 2px solid light-dark(#0968bf, var(--mp-focus, Highlight));
+  outline-offset: 2px;
+}
+
+/* Keep the platform picker where customizable selects are unavailable. */
+@supports (appearance: base-select) and selector(select::picker(select)) {
+  .dropdown,
+  .dropdown::picker(select) {
+    appearance: base-select;
+  }
+
+  .dropdown {
+    align-items: center;
+    gap: .55em;
+  }
+
+  .dropdown::picker-icon {
+    content: "";
+    flex: none;
+    width: .48em;
+    height: .48em;
+    margin: -.2em .2em 0 auto;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+    opacity: .8;
+  }
+
+  .dropdown:open::picker-icon {
+    transform: rotate(225deg);
+    margin-block: .2em 0;
+    color: light-dark(#0968bf, var(--mp-focus, Highlight));
+  }
+
+  .dropdown::picker(select) {
+    margin-block: 4px;
+    padding: 4px;
+    max-inline-size: calc(100vw - 16px);
+    max-block-size: min(20rem, 45dvh);
+    overflow: auto;
+    overscroll-behavior: contain;
+    border: 1px solid light-dark(#d6dce2, var(--mp-border, ButtonBorder));
+    border-radius: var(--mp-radius, 10px);
+    background: light-dark(#fff, var(--mp-surface, Canvas));
+    color: CanvasText;
+    font: 400 13px/1.4 "Segoe UI", sans-serif;
+    text-align: start;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 28%);
+  }
+
+  .dropdown optgroup {
+    padding-block: 4px;
+    color: light-dark(#596675, var(--mp-muted, GrayText));
+    font-weight: 600;
+  }
+
+  .dropdown option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 32px;
+    padding: 6px 10px;
+    border-radius: var(--mp-control-radius, 6px);
+    color: CanvasText;
+    font-weight: 400;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+
+  .dropdown option::checkmark {
+    order: 1;
+    margin-inline-start: auto;
+    color: currentColor;
+  }
+
+  .dropdown option:checked {
+    background: light-dark(#165c99, var(--mp-selected, Highlight));
+    color: white;
+  }
+
+  .dropdown option:enabled:not(:checked):is(:hover, :focus) { background: light-dark(#edf3fa, var(--mp-hover, ButtonFace)); }
+  .dropdown option:focus-visible { outline: 1px solid light-dark(#0968bf, var(--mp-focus, Highlight)); outline-offset: -1px; }
+  .dropdown option:disabled { color: light-dark(#596675, var(--mp-muted, GrayText)); opacity: .7; cursor: not-allowed; }
+
+  @media (pointer: coarse) {
+    .dropdown option { min-height: 44px; }
+  }
+}

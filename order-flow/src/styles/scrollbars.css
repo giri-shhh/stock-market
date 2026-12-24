@@ -1,0 +1,36 @@
+:root {
+  --scrollbar-thumb: var(--mp-border, #383f44);
+}
+
+:root[data-theme='light'] {
+  --scrollbar-thumb: var(--mp-border, #bac5ce);
+}
+
+/* Keep native sizing. Reset the inherited color so a scrolling parent
+   doesn't reveal the scrollbars of its nested panels. */
+* {
+  scrollbar-color: transparent transparent;
+}
+
+[data-scrolling] {
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+@supports not (scrollbar-color: gray transparent) {
+  ::-webkit-scrollbar {
+    width: 16px;
+    height: 16px;
+  }
+
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner,
+  ::-webkit-scrollbar-thumb {
+    background: transparent;
+  }
+
+  [data-scrolling]::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb) padding-box;
+    border: 3px solid transparent;
+    border-radius: 999px;
+  }
+}
